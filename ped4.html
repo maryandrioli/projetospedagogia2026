@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PED4 · Metodologias Inovadoras para a Aprendizagem · Galeria de projetos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body data-turma="PED4">
+  <header class="topo">
+    <div class="envoltorio">
+      <a class="marca" href="index.html">
+        <svg class="marca-sinal" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="2" width="14" height="14" rx="3" fill="#f39223" transform="rotate(10 9 9)"/><circle cx="25" cy="9" r="6" fill="none" stroke="#d4e026" stroke-width="4"/><circle cx="9" cy="25" r="6" fill="#1fa89a"/><rect x="19" y="19" width="12" height="12" rx="2" fill="#6a2c91"/></svg>
+        <span>Galeria de projetos<small>Pedagogia · IFSP São Roque</small></span>
+      </a>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="ped2.html">PED2</a>
+        <a href="ped4.html" aria-current="page">PED4</a>
+        <a href="index.html#avaliar">Avaliar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-turma">
+      <span class="confete c-circulo" style="width:120px;height:120px;border-width:18px;border-color:#1fa89a;top:30px;right:5%"></span>
+      <span class="confete c-quadrado" style="background:#6a2c91;top:50px;right:22%"></span>
+      <span class="confete c-ponto" style="background:#6a2c91;width:12px;height:12px;bottom:40px;right:12%"></span>
+      <div class="envoltorio">
+        <span class="selo" style="background:#1fa89a;color:#fff;display:inline-block;padding:4px 14px;border-radius:999px;font-family:var(--fonte-titulo);font-weight:600;letter-spacing:.08em">PED4</span>
+        <h1 id="titulo-disciplina">Metodologias Inovadoras para a Aprendizagem</h1>
+        <p class="descricao" id="descricao-turma"></p>
+        <p class="pergunta-guia" id="pergunta-turma"></p>
+      </div>
+    </section>
+
+    <section class="secao" style="padding-top:20px">
+      <div class="envoltorio">
+        <h2 class="visualmente-oculto">Projetos</h2>
+        <div class="barra-filtros" id="filtros" role="group" aria-label="Filtrar por tipo de produção"></div>
+        <div class="grade" id="grade" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="detalhe" id="detalhe" aria-labelledby="detalhe-titulo">
+    <button class="fechar" type="button" aria-label="Fechar">×</button>
+    <div id="detalhe-conteudo"></div>
+  </dialog>
+
+  <footer class="rodape">
+    <div class="envoltorio">
+      <p>Licenciatura em Pedagogia · Instituto Federal de São Paulo, câmpus São Roque<br>Organização: Profa. Mary Grace P. Andrioli</p>
+      <p>Materiais publicados com autorização dos grupos, sob as licenças indicadas em cada projeto.<br><span id="atualizado"></span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/galeria.js"></script>
+</body>
+</html>
