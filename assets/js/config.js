@@ -20,7 +20,7 @@ window.GALERIA_CONFIG = {
     },
     PED4: {
       disciplina: 'Metodologias Inovadoras para a Aprendizagem',
-      descricao: 'Propostas para bibliotecas escolares e espaços culturais, para crianças de 5 a 9 anos, desenvolvidas no percurso de Design Thinking em parceria com a Associação Casa da Árvore, no projeto Bibliotecas Tech.',
+      descricao: 'Propostas para bibliotecas, salas de leitura e espaços culturais desenvolvidas a partir da cocriação, com o intuito de incentivar a leitura e a criatividade em uma sociedade rodeada por telas.',
       pergunta: 'Como podemos ampliar a disposição, o prazer e o tempo de dedicação das crianças dos anos iniciais à leitura e à escrita, de modo que as crianças com mais dificuldade se sintam seguras para participar, tentar e persistir?',
       especificos: [
         ['achado', 'Achado de campo que sustenta a proposta'],
