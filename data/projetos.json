@@ -1,4 +1,248 @@
 {
-  "atualizado_em": null,
-  "projetos": []
+  "atualizado_em": "2026-12-08T02:29:14+00:00",
+  "projetos": [
+    {
+      "id": "ped2-de-volta-ao-quintal",
+      "turma": "PED2",
+      "nome": "De Volta ao Quintal",
+      "integrantes": [
+        "Geisiane Vieira",
+        "Isabelly Andrade",
+        "Juliana Noronha",
+        "Laura Stephanie",
+        "Maila Darilene",
+        "Maria Vitória",
+        "Marya Clara Calazans",
+        "Yasmin Mendes"
+      ],
+      "resumo": "A oficina “De Volta ao Quintal” foi desenvolvida com a intenção de resgatar\nas memórias de infância de professores e profissionais da educação,\nconvidando-os a revisitar experiências, afetos e brincadeiras que fizeram parte\nde suas trajetórias.",
+      "tipos": [
+        "Brincadeira ou vivência",
+        "Espaço brincante ou de leitura"
+      ],
+      "pergunta": "Qual a importância do brincar na infância e na formação docente?",
+      "publico": [
+        "Crianças de 2 a 5 anos",
+        "Crianças de 5 a 9 anos",
+        "Crianças de 9 a 12 anos",
+        "Educadores",
+        "Famílias e comunidade"
+      ],
+      "onde": [
+        "Escola",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Praça ou espaço público",
+        "Casa e família",
+        "Formação de professores"
+      ],
+      "como_funciona": "Brincadeiras tradicionais como amarelinha, bolinha de gude, pular corda e Pato, Pato e Ganso. Utiliza materiais simples, como giz, corda e bolinhas de gude. O mediador organiza e incentiva a participação.",
+      "acolhimento": "As brincadeiras podem ser adaptadas às necessidades e possibilidades de cada participante, respeitando seus ritmos, diferenças e condições de mobilidade.",
+      "percurso": "O grupo realizou brincadeiras no Recanto da Cascata, entrevistas com professores e a produção de um vídeo. Durante o processo, enfrentamos baixa participação na oficina e refletimos sobre a importância do brincar na infância e na vida adulta.",
+      "referencias": "Livros de Adriana Friedmann e Tizuko Kishimoto, pesquisas sobre brincadeiras tradicionais, entrevistas com professores do IFSP e vivências realizadas no Recanto da Cascata.",
+      "especificos": {
+        "modalidade": "c) Espaço brincante",
+        "cultura": "A proposta resgata brincadeiras tradicionais presentes na infância de diferentes gerações, transmitidas por famílias, amigos e comunidades. São práticas culturais que podem ser modificadas e adaptadas conforme cada região e grupo social.",
+        "campo": "As entrevistas com professores mostraram a importância das brincadeiras nas memórias da infância. Essa observação orientou a proposta de resgatar brincadeiras tradicionais e refletir sobre sua importância na educação."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1Y0GqH1ovY6c6sCTtq4DPaHavrBzI2JcQ&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1nqYZ2WRF2j0WUacktc7qv3LSAsy5kjVA&sz=w1600",
+          "alt": "Colagem de fotos, imagens e figuras",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1O2ciN0upteHrsyjR5Mj9ed5cm53Az0b7&sz=w1600",
+          "alt": "Sete integrantes do grupo posam juntos, atrás de duas amarelinhas: uma com números coloridos e outra com desenhos de mãos e pés. Ao fundo, há um painel decorado com mãos pintadas de diferentes cores.",
+          "legenda": ""
+        }
+      ],
+      "video": null,
+      "audios": [],
+      "anexos": [
+        "https://drive.google.com/file/d/1OpVUgVjznYwr8BFiVkMW5_g_UE3mJwYN/view"
+      ],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped2-jogos-tradicionais-pelo-mundo",
+      "turma": "PED2",
+      "nome": "Jogos tradicionais pelo mundo",
+      "integrantes": [
+        "Heloisa Lacerda",
+        "Daniele Costa",
+        "Jennifer Fernandes",
+        "Kemilly Souza",
+        "Larissa da Silva",
+        "Suellen Aparecida",
+        "Yasmim Clara"
+      ],
+      "resumo": "O projeto “Jogos tradicionais pelo Mundo\" apresenta jogos tradicionais de diferentes partes do mundo, convidando o público a conhecer outras culturas por meio dessas práticas. A proposta é apresentar suas histórias e regras, além de proporcionar momentos de interação e experimentação, mostrando que os jogos também são uma forma de conhecer diferentes povos e suas tradições.",
+      "tipos": [
+        "Jogo",
+        "Brinquedo",
+        "Brincadeira ou vivência"
+      ],
+      "pergunta": "A escolha do tema surgiu da nossa percepção de que, atualmente, muitos jovens e adolescentes estão cada vez mais acostumados a ter respostas e soluções rápidas por meio da internet e das inteligências artificiais. Com isso, pensamos na importância de resgatar jogos que estimulem o raciocínio lógico, a estratégia e a capacidade de resolver problemas, além de incentivar a interação social. A proposta também surgiu da vontade de mostrar que os jogos tradicionais, além de fazerem parte da cultura de diferentes povos, ainda podem proporcionar experiências de aprendizagem e convivência.",
+      "publico": [
+        "Crianças de 9 a 12 anos",
+        "Famílias e comunidade"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Praça ou espaço público",
+        "Casa e família"
+      ],
+      "como_funciona": "A atividade foi organizada em mesas no pátio, posicionadas próximas umas das outras, cada uma com um jogo tradicional e seus respectivos materiais, produzidos com materiais recicláveis ou de fácil acesso. Foram disponibilizadas cadeiras para que os participantes pudessem se sentar e experimentar os jogos. O tempo de duração variava de acordo com cada brincadeira, pois algumas partidas eram mais rápidas, enquanto outras exigiam mais tempo. O projeto contou com sete integrantes, cada um responsável por apresentar um jogo, explicar suas regras, orientar os participantes e atuar como mediador durante a experiência.",
+      "acolhimento": "A proposta permite que crianças com diferentes ritmos e formas de aprendizagem participem, pois envolve atividades práticas, visuais e de manipulação de peças. O uso de materiais como tampinhas, peças e tabuleiros possibilita explorar o toque, a coordenação motora e a percepção dos movimentos. Além disso, as regras são explicadas pelos mediadores, permitindo que crianças que ainda não leem sozinhas também consigam jogar. Cada participante pode experimentar os jogos no seu próprio ritmo, contando com orientação sempre que necessário.",
+      "percurso": "Ao longo do semestre, uma das nossas maiores dificuldades foi escolher jogos que fossem tradicionais, tivessem uma história por trás e, ao mesmo tempo, fossem fáceis de adaptar e compreender pelas crianças. Durante o processo, fizemos várias mudanças nas regras, nos materiais e na organização dos jogos até chegarmos a uma proposta que consideramos adequada. Também tivemos a oportunidade de conhecer jogos e tradições de diferentes lugares, aprendendo coisas novas durante as pesquisas. Outra aprendizagem importante foi perceber como o trabalho em grupo faz diferença, pois cada integrante contribuiu com ideias e habilidades, tornando o desenvolvimento do projeto mais fácil e enriquecedor.",
+      "referencias": "As principais referências teóricas foram Johan Huizinga, em Homo Ludens, que aborda a importância do jogo na formação da cultura; Gilles Brougère, que discute os jogos como construções sociais e culturais; Lev Vigotski, com suas contribuições sobre a interação social e o desenvolvimento infantil; Jean Piaget, que relaciona os jogos ao desenvolvimento do raciocínio, da autonomia e da cooperação; e Tizuko Morchida Kishimoto, que aborda o papel dos jogos e das brincadeiras na educação e na infância. Essas referências ajudaram o grupo a compreender a importância dos jogos para o desenvolvimento humano e para as experiências de aprendizagem e convivência.",
+      "especificos": {
+        "modalidade": "a) Projeto de educação e cultura",
+        "cultura": "O projeto reúne jogos tradicionais de diferentes regiões do mundo, como o Jogo da Onça, associado a povos indígenas da América do Sul, especialmente Bororo, Guarani e Manchineri; o Pachisi, originário da Índia; o Yut Nori, tradicional da Coreia; o Awele, praticado em regiões da África Ocidental; a Morra, presente em diferentes regiões da Itália; e o Cymbergaj, de origem polonesa. Esses jogos fazem parte da história e das tradições de diferentes povos, sendo transmitidos e modificados ao longo das gerações. Ao reproduzi-los com materiais acessíveis e recicláveis, buscamos valorizar essas práticas e proporcionar o contato com diferentes tradições.",
+        "campo": "Durante a apresentação, observamos a curiosidade e o interesse dos participantes, entre estudantes, coordenadores e docentes, em conhecer e experimentar jogos tradicionais de diferentes lugares. Percebemos que muitos faziam comparações com jogos que já conheciam, como o Jogo da Onça com a Dama e o Pachisi com o Ludo. Também notamos a curiosidade em relação às regras e às diferentes formas de jogar. Essas observações reforçaram a importância de apresentar jogos menos conhecidos, proporcionando novas experiências e incentivando a interação entre os participantes. Isso também confirmou nossa escolha de trabalhar com jogos que estimulassem o raciocínio e a convivência.",
+        "conceitos": "No projeto, entendemos o jogo como uma atividade organizada por regras e objetivos, que estimula o raciocínio, a estratégia e a interação entre os participantes. O brinquedo está relacionado aos materiais e objetos utilizados para jogar, como tabuleiros, tampinhas e peças, muitos deles confeccionados com materiais recicláveis. Já a brincadeira acontece na própria experiência de jogar, nas trocas, nas descobertas e na participação de cada pessoa. O espaço brincante foi construído por meio das mesas organizadas no pátio da faculdade, onde os participantes puderam conhecer, experimentar e interagir com os diferentes jogos."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1gdcB6T81SZynHzreRWDiFwI6RGphXRr-&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1cP5hjiq-J4kLAVtC2veek5tS7TYpGLoG&sz=w1600",
+          "alt": "Duas mesas com tabuleiros de Mancala feitos com bandejas de ovos, sementes e materiais recicláveis. Uma pessoa movimenta as peças enquanto outra acompanha.",
+          "legenda": "Estudantes experimentando o jogo Mancala (Awele), confeccionado com materiais acessíveis."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1IjyQE7h8nvxMN-HRgnA7gwFjA9vWLFVO&sz=w1600",
+          "alt": "Seis estudantes posam juntas em frente ao cartaz do projeto, com fichas de autoria dos jogos expostas na parede.",
+          "legenda": "Integrantes do grupo reunidas durante a apresentação do projeto Jogos Tradicionais pelo Mundo."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1k4wb3kKGXLWeKsK2PcssmYo2eBQDHPgH&sz=w1600",
+          "alt": "Tabuleiro de Pachisi em formato de cruz, com casas coloridas, peças de diferentes cores e uma ficha explicativa com QR Code sobre o jogo.",
+          "legenda": "Tabuleiro do jogo Pachisi confeccionado pelo grupo."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1lSIYF4kb5gBe64IfQpEd_96ujYY4nv6G&sz=w1600",
+          "alt": "Tabuleiro do Jogo da Onça sobre uma mesa, com uma peça representando a onça e outras peças representando os cachorros. Ao lado, há fichas informativas e um QR Code.",
+          "legenda": "Apresentação do Jogo da Onça, com tabuleiro e peças confeccionados pelo grupo."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1aSdZssVU5_JokxReAaUPhJESPHCA1th0&sz=w1600",
+          "alt": "Tabuleiro quadrado do Yut Nori com caminhos circulares, peças coloridas e uma ficha explicativa posicionada à frente.",
+          "legenda": "Tabuleiro do jogo Yut Nori produzido para a exposição."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1YR_QFmzWugTKdqVwu5g-Obji_HQph1aP&sz=w1600",
+          "alt": "Cartaz principal com o título Jogos Tradicionais pelo Mundo, acompanhado de bandeiras de diferentes países e fichas informativas dos jogos desenvolvidos pelo grupo.",
+          "legenda": "Exposição dos cartazes e das fichas de autoria dos jogos tradicionais."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1_hP98Y7hJ90c6CpAQmAH1kYNMAIIT5aA&sz=w1600",
+          "alt": "Três estudantes sentadas ao redor de uma mesa, interagindo com o tabuleiro de Pachisi e movimentando suas peças.",
+          "legenda": "Participantes experimentando o jogo Pachisi durante a exposição."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1JQHiJ4nIDQYJLkzp1jSOo49e-U6tsAmm&sz=w1600",
+          "alt": "Uma estudante conversa com uma visitante enquanto apresenta o jogo Mancala (Awele), confeccionado com bandejas de ovos e sementes, explicando sua dinâmica.",
+          "legenda": "Interação com o jogo Mancala (Awele) durante a exposição dos jogos tradicionais."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=17u3TWlJp-txZ607cfUgH37oul8PVl85S&sz=w1600",
+          "alt": "Estudante apresentando o jogo para uma docente sentadas frente a frente em uma mesa, conhecendo e jogando o Jogo da Onça, utilizando o tabuleiro e as peças confeccionadas pelo grupo.",
+          "legenda": "Participante experimentando o Jogo da Onça durante a exposição."
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1_URRyjvFXSHyn1BPuqJGbMQb-tCwOtJo&sz=w1600",
+          "alt": "Um estudante movimenta as peças no tabuleiro de Mancala (Awele), enquanto uma integrante do grupo acompanha a partida e orienta a atividade.",
+          "legenda": "Visitante conhecendo e experimentando o jogo Mancala (Awele)."
+        }
+      ],
+      "video": null,
+      "audios": [],
+      "anexos": [
+        "https://drive.google.com/file/d/1F1E73Eo7NHg7gdKIokxdsA3cfLFAPZ5x/view",
+        "https://drive.google.com/file/d/1KdZwVb2ibBt-JQO3HVnM3ioBVGzouA3u/view"
+      ],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-calivroscopio",
+      "turma": "PED4",
+      "nome": "Calivroscópio",
+      "integrantes": [
+        "Eloah Crivellari Silva",
+        "Gabriel Phillip Crivellari da Silva",
+        "Marcos Vinícius dos Santos Oliveira",
+        "Rosania Brasilina de Lima"
+      ],
+      "resumo": "Este projeto consiste em uma estrutura estilo gazebo com fragmentos textuais que serão lidos através de lentes ou lupas e montados de acordo com a compreensão do leitor. Incentivando uma escrita criativa, leitura e compreensão de texto.",
+      "tipos": [
+        "Espaço brincante ou de leitura"
+      ],
+      "pergunta": "Como podemos incentivar a leitura na era da tecnologia?",
+      "publico": [
+        "Crianças de 5 a 9 anos",
+        "Crianças de 9 a 12 anos"
+      ],
+      "onde": [
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Praça ou espaço público"
+      ],
+      "como_funciona": "Precisaremos de lupas, papel e uma estrutura para pendurá-los. A dinâmica pode acolher um grupo de 3 a 4 crianças por vez (em uma estrutura menor), onde cada uma busca dentre varias opções textos curtos, sílabas, versos ou qualquer conteúdo que se encaixe na intencionalidade pedagógica planejada. E o adulto vai direcionar a criança para juntá-las em sua própria produção textual.",
+      "acolhimento": "Tendo textos de diversos tamanhos, pode acompanhar diferentes ritmos de leitura, pendurados em diferentes alturas, e pode acolher crianças com baixa visão por conta da lente de aumento, papéis escritos em braille trariam aceso às pessoas cegas.",
+      "percurso": "Para acessar o máximo de crianças possíveis, tivemos que pensar em diferentes alturas, capacidades, formas de acesso e isso foi expandindo nosso olhar com o projeto.",
+      "referencias": "Tivemos a ideia através de uma visita de campo promovida pelo Serranias, em uma empresa.",
+      "especificos": {
+        "achado": "Ao decorrer das entrevistas, notamos que havia uma necessidade de que a leitura fosse mais dinâmica e divertida, para que se criasse um afeto e gosto pela ação.",
+        "versoes": "Na primeira versão, montamos a proposta apenas com poemas, mas ao decorrer do projeto e com os feedbacks, percebemos que dava acesso à muito poucas pessoas e notamos a necessidade de abranger melhor a diversidade.",
+        "dimensoes": "A proposta visa a disposição de forma dinâmica o que nos traz prazer por meio da curiosidade, por mais que não utilize de tecnologias digitais, utiliza de outras formas de tecnologia que aguça a curiosidade e a expectativa dos envolvidos e por não ter a espera por um resultado exato, aumenta a segurança de se expor e tentar participar, para diversos níveis de entendimento.",
+        "espacos": "Se deixarmos a proposta exposta numa biblioteca ou espaço cultural, com instruções, descrevendo um desafio, pode instigar a curiosidade e o impulso de experienciar essa situação, desenvolvendo a leitura de forma fluida e lúdica.",
+        "integracao": "Seriam necessários canos PVC para montar a estrutura com as medidas de acordo com o tamanho do espaço, lupas, barbantes e monóculos, papel, e uma pessoa ou uma placa para instruir."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1gvt_d2k5Mo5iLVeGTLldQgUMZ64PQKgT&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1NiRXYSK4jeiRkcxuANfpRwybX07Yx33u&sz=w1600",
+          "alt": "Fotos do protótipo do projeto em versão reduzida (foto 1 de 6).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1ypMPpZmU70u7yocBZm0aIbxItnCUqtFq&sz=w1600",
+          "alt": "Fotos do protótipo do projeto em versão reduzida (foto 2 de 6).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1JlUa2QOn4QWb-renfR4CnxZi0m09G303&sz=w1600",
+          "alt": "Fotos do protótipo do projeto em versão reduzida (foto 3 de 6).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=17ttqL6BCVctN7snwdWeIEUP9nf5KYAET&sz=w1600",
+          "alt": "Fotos do protótipo do projeto em versão reduzida (foto 4 de 6).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=11vtgp1sVgDY_udTsNv66b5HZvSS4yAJ2&sz=w1600",
+          "alt": "Fotos do protótipo do projeto em versão reduzida (foto 5 de 6).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1duEzr-IMkN9jdoOFn96wpz2GWcRhInqV&sz=w1600",
+          "alt": "Fotos do protótipo do projeto em versão reduzida (foto 6 de 6).",
+          "legenda": ""
+        }
+      ],
+      "video": null,
+      "audios": [],
+      "anexos": [],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    }
+  ]
 }

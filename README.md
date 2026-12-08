@@ -37,6 +37,10 @@ Entram na galeria apenas as respostas com a autorização de publicação marcad
 - **Títulos das perguntas do formulário:** o script localiza cada coluna pelo início do título (por exemplo, "Pergunta que orientou..."). Se o início de um título mudar, ajuste a lista `COLUNAS` em `scripts/atualizar_dados.py`.
 - **Teste local:** `python scripts/atualizar_dados.py respostas.csv` gera os dados a partir de um CSV baixado da aba `publico`; depois, `python -m http.server` e abra `http://localhost:8000`.
 
+## Descrição das imagens
+
+O script reconhece três formatos na pergunta "Descrição das imagens": blocos `Foto 1` / `Legenda:` / `Texto alternativo:` (a legenda aparece sob a foto e o texto alternativo fica no atributo `alt`); lista numerada (`1- ...`, `2- ...`); ou uma linha por foto. Uma descrição única para várias fotos é aplicada a todas. Respostas que apenas repetem o enunciado da pergunta são tratadas como vazias.
+
 ## Vídeos
 
 Links do YouTube (de preferência "não listado") e do Google Drive são incorporados na ficha do projeto. Vídeos enviados como arquivo no formulário aparecem pelo visualizador do Drive, desde que a pasta de uploads esteja compartilhada (passo 5).

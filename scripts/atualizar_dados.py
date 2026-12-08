@@ -103,6 +103,35 @@ def linhas_texto(valor):
     return [v.strip() for v in re.split(r"[\r\n]+", valor or "") if v.strip()]
 
 
+def descricoes_fotos(valor):
+    """Interpreta a descrição das imagens e devolve uma lista de {"legenda", "alt"} por foto.
+
+    Aceita três formatos:
+      - blocos "Foto 1 / Legenda: ... / Texto alternativo: ..." (o modelo sugerido no formulário);
+      - lista numerada "1- ...", "2) ...", "3. ...";
+      - uma linha por foto (texto livre).
+    """
+    texto = (valor or "").strip()
+    if not texto:
+        return []
+    blocos = re.split(r"(?im)^\s*[*\-•]?\s*foto\s*\d+\s*[:.\-]?\s*$", texto)
+    if len(blocos) > 1:
+        saida = []
+        for bloco in blocos[1:]:
+            leg = re.search(r"(?is)legenda\s*:\s*(.+?)(?=^\s*[*\-•]?\s*texto alternativo\s*:|\Z)", bloco, re.M)
+            alt = re.search(r"(?is)texto alternativo\s*:\s*(.+)", bloco)
+            legenda = re.sub(r"\s+", " ", leg.group(1)).strip() if leg else ""
+            alternativo = re.sub(r"\s+", " ", alt.group(1)).strip() if alt else ""
+            if not legenda and not alternativo:
+                alternativo = re.sub(r"\s+", " ", bloco).strip()
+            saida.append({"legenda": legenda, "alt": alternativo or legenda})
+        return saida
+    itens = re.split(r"(?m)^\s*\d+\s*[-.)]\s*", texto)
+    if len(itens) > 1:
+        return [{"legenda": "", "alt": re.sub(r"\s+", " ", i).strip()} for i in itens[1:] if i.strip()]
+    return [{"legenda": "", "alt": l} for l in linhas_texto(texto)]
+
+
 def autorizado(linha, ix):
     if "autorizacao" in ix and not (linha[ix["autorizacao"]] or "").strip():
         return False
@@ -120,16 +149,32 @@ def turma_de(valor):
     return None
 
 
-def converter(linha, ix):
-    pega = lambda k: (linha[ix[k]].strip() if k in ix and ix[k] < len(linha) else "")
+def converter(linha, ix, cabecalho):
+    def pega(k):
+        if k not in ix or ix[k] >= len(linha):
+            return ""
+        valor = linha[ix[k]].strip()
+        # Resposta que só repete o enunciado da pergunta (texto de ajuda colado) é tratada como vazia.
+        titulo = normalizar(cabecalho[ix[k]])
+        if titulo and normalizar(valor).startswith(titulo) and len(valor) < 220:
+            return ""
+        return valor
+
     turma = turma_de(pega("turma"))
     nome = pega("nome")
     if not turma or not nome:
         return None
 
-    descricoes = linhas_texto(pega("descricao_imagens"))
-    fotos = [{"src": imagem_drive(fid), "alt": descricoes[i] if i < len(descricoes) else ""}
-             for i, fid in enumerate(ids_drive(pega("fotos")))]
+    descricoes = descricoes_fotos(pega("descricao_imagens"))
+    fotos = []
+    ids_fotos = ids_drive(pega("fotos"))
+    if len(descricoes) == 1 and len(ids_fotos) > 1:
+        # Uma única descrição para várias fotos: vale para todas, com a posição de cada uma.
+        base = descricoes[0]["alt"].rstrip(".")
+        descricoes = [{"legenda": "", "alt": f"{base} (foto {i + 1} de {len(ids_fotos)})."} for i in range(len(ids_fotos))]
+    for i, fid in enumerate(ids_fotos):
+        d = descricoes[i] if i < len(descricoes) else {"legenda": "", "alt": ""}
+        fotos.append({"src": imagem_drive(fid), "alt": d["alt"], "legenda": d["legenda"]})
     capa_ids = ids_drive(pega("capa"))
 
     video = None
@@ -191,7 +236,7 @@ def main():
         linha = linha + [""] * (len(linhas[0]) - len(linha))
         if not autorizado(linha, ix):
             continue
-        p = converter(linha, ix)
+        p = converter(linha, ix, linhas[0])
         if p:
             por_id[p["id"]] = p  # se houver envios repetidos, fica o mais recente (linhas vêm em ordem)
     projetos = sorted(por_id.values(), key=lambda p: (p["turma"], normalizar(p["nome"])))

@@ -107,7 +107,7 @@
 
   function abrir(p, origem) {
     conteudo.innerHTML = '';
-    if (p.capa) conteudo.appendChild(el('img', { classe: 'capa-grande', src: p.capa, alt: (p.fotos && p.fotos[0] && p.fotos[0].alt) || '' }));
+    if (p.capa) conteudo.appendChild(el('img', { classe: 'capa-grande', src: p.capa, alt: 'Imagem de capa do projeto ' + p.nome }));
     else conteudo.appendChild(provisorio('foto', 'Espaço para a imagem de capa', 'capa-grande'));
 
     var c = el('div', { classe: 'conteudo' });
@@ -131,7 +131,8 @@
     var fotos = el('div', { classe: 'fotos' });
     if (p.fotos && p.fotos.length) {
       p.fotos.forEach(function (f) {
-        fotos.appendChild(el('figure', {}, [el('img', { src: f.src, alt: f.alt || '', loading: 'lazy' }), f.alt ? el('figcaption', { texto: f.alt }) : null]));
+        var legenda = f.legenda || f.alt;
+        fotos.appendChild(el('figure', {}, [el('img', { src: f.src, alt: f.alt || f.legenda || '', loading: 'lazy' }), legenda ? el('figcaption', { texto: legenda }) : null]));
       });
     } else {
       for (var i = 1; i <= 3; i++) fotos.appendChild(el('figure', {}, [provisorio('foto', 'Espaço para foto ' + i)]));
