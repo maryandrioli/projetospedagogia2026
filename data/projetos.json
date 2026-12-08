@@ -58,7 +58,9 @@
           "legenda": ""
         }
       ],
-      "video": null,
+      "video": {
+        "url": "https://drive.google.com/file/d/1b_hvcZb9lXgFYH-sZ8iYbaVNOUKCWiDP/view?usp=sharing"
+      },
       "audios": [],
       "anexos": [
         "https://drive.google.com/file/d/1OpVUgVjznYwr8BFiVkMW5_g_UE3mJwYN/view"
