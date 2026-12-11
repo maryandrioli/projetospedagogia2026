@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T14:47:30+00:00",
+  "atualizado_em": "2026-12-11T14:04:13+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -431,6 +431,335 @@
       "video": null,
       "audios": [],
       "anexos": [],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-detetives-literarios",
+      "turma": "PED4",
+      "nome": "Detetives Literários",
+      "integrantes": [
+        "Ana Jaqueline do Carmo Rodrigues, Camilly Vitória Pereira, Isabella Sayuri de Oliveira Miki eJoice Vieira Leite"
+      ],
+      "resumo": "O projeto “Detetives Literários” busca despertar o interesse das crianças pela leitura de forma lúdica e divertida. Por meio de pistas e mistérios, os pequenos são convidados a descobrir qual livro está escondido, conhecer sua história e soltar a imaginação. A proposta incentiva a leitura, a criatividade, a interpretação e a escrita.",
+      "tipos": [
+        "Espaço brincante ou de leitura"
+      ],
+      "pergunta": "O grande avanço tecnológico e o vicio em celulares e eletrônicos",
+      "publico": [
+        "Crianças de 5 a 9 anos",
+        "Crianças de 9 a 12 anos"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Brinquedoteca"
+      ],
+      "como_funciona": "Materiais: Livro de literatura infantil, papel kraft ou papel de presente e pequenos papéis com pistas sobre a história.\n\nTempo: Um capítulo por semana\n\nParticipantes: Crianças de uma turma, com a quantidade adaptada à realidade do grupo.\n\nPapel do adulto/mediador: Escolher e embrulhar o livro, preparar e apresentar as pistas, conduzir a investigação, realizar a leitura, estimular perguntas, incentivar a criação de finais e respeitar o ritmo de aprendizagem de cada criança.",
+      "acolhimento": "A proposta respeita os diferentes ritmos e níveis de aprendizagem, permitindo que cada criança participe à sua maneira. As que ainda não leem sozinhas podem acompanhar a leitura, dar palpites e expressar suas ideias oralmente ou por desenhos. O projeto também permite adaptar as pistas conforme a idade e o desenvolvimento da turma.",
+      "percurso": "Inicialmente, a ideia era criar um livro desmontável, no qual as crianças precisariam organizar as partes da história na sequência correta. Porém, ao desenvolvermos a proposta, decidimos transformá-la em uma investigação literária, criando um mistério com pistas para despertar a curiosidade das crianças e tornar a descoberta do livro ainda mais divertida.",
+      "referencias": "Filme: Xuxa em O Mistério de Feiurinha\nLivro: mandíbula de caim",
+      "especificos": {
+        "achado": "percebemos que muitas crianças têm mais interesse em celulares, tablets e videogames do que nos livros, por isso, pensamos em uma forma diferente de incentivar a leitura, usando pistas, mistérios e brincadeiras para despertar a curiosidade e a vontade de conhecer novas histórias",
+        "versoes": "a ideia era esconder um livro e entregar pistas para que as crianças tentassem descobrir qual era a história, depois, organizamos melhor a atividade, incluindo momentos de conversa, participação das crianças e criação de finais diferentes para a história, assim, a proposta ficou mais completa e permite trabalhar também a imaginação e a criatividade",
+        "dimensoes": "a proposta busca tornar a leitura mais divertida, despertando o interesse das crianças por meio de pistas e mistérios, tqmbém procura oferecer uma atividade diferente das telas, respeita o tempo de aprendizagem de cada criança, permitindo que ela participe falando, desenhando ou escrevendo, além disso, todos podem dar suas opiniões e criar suas próprias ideias, sem medo de errar",
+        "espacos": "ao levar o projeto para uma biblioteca, podemos aproximar ainda mais as crianças dos livros, a ideia é transformar esses lugares em espaços de descobertas e diversão, onde a leitura seja apresentada de uma maneira mais interessante e participativa"
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1z-WOMhEyDNvWm5OGrdBFYrH1gKGnM4H_&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1A1GgbtdEKirMXaAT3QbhJXNYmaGBTMbl&sz=w1600",
+          "alt": "Legenda: Uma experiência de leitura que transforma a curiosidade em descoberta!",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=17elsqQj82XGHMfvWDmvtxA4ze_G-_MHB&sz=w1600",
+          "alt": "Texto alternativo: Mesa com a exposição do projeto Detetives Literários em uma biblioteca. Há um livro infantil exposto em um suporte de madeira, outros livros, uma lupa, um caderno com a frase “Encontre as pistas”, uma pelúcia e elementos decorativos que remetem a uma investigação literária.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1drjjTdAlltuhsPNGTWhnxh76KYMXqjLe&sz=w1600",
+          "alt": "",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1Il6oMEHoZfEJXPuKz4ZdaiRF_Jvh_XPR&sz=w1600",
+          "alt": "",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=18dswUDobVATupEX1ipAeR-ThTI3oNJGC&sz=w1600",
+          "alt": "",
+          "legenda": ""
+        }
+      ],
+      "video": {
+        "url": "https://drive.google.com/file/d/1dHVh9L-HbXVYA2rqJPReuBO_RApWyS65/view"
+      },
+      "audios": [],
+      "anexos": [],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-fone-de-historia-ouvir-imaginar-e-descobrir",
+      "turma": "PED4",
+      "nome": "Fone de história: ouvir, imaginar e descobrir",
+      "integrantes": [
+        "Andressa da Silva Souza",
+        "Alessandro Rezende Tavares"
+      ],
+      "resumo": "O protótipo aproxima as crianças da literatura por meio de audiolivros armazenados em um cartão de memória no fone, sem depender de livros impressos. A escuta estimula a imaginação, a atenção e a compreensão oral. Depois, as crianças podem compartilhar impressões, recontar histórias, desenhar personagens ou criar novos finais, transformando a experiência em descoberta, criatividade e troca.",
+      "tipos": [
+        "E-book ou guia",
+        "Podcast ou produção em áudio",
+        "Plataforma ou recurso digital",
+        "Projeto de educação e cultura"
+      ],
+      "pergunta": "Como podemos aproximar as crianças da literatura de forma prática e envolvente, mesmo sem o uso de livros impressos?  A proposta é com o uso de fones com audiolivros para estimular a imaginação, a escuta e a criatividade das crianças.",
+      "publico": [
+        "Crianças de 5 a 9 anos"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Casa e família"
+      ],
+      "como_funciona": "O protótipo utiliza fones de ouvido com audiolivros armazenados em um cartão de memória. A criança escolhe ou recebe uma história para ouvir, individualmente ou em pequenos grupos. Depois, pode compartilhar o que entendeu e sentiu por meio de uma conversa, de um reconto, de um desenho ou da criação de um novo final. A atividade pode durar de 15 a 30 minutos, conforme a história e o ritmo das crianças. São necessários fones, cartão de memória, aparelho compatível e audiolivros. O adulto mediador ajuda no uso dos equipamentos, acolhe as interpretações e incentiva a participação.",
+      "acolhimento": "A escuta permite que crianças que ainda não leem sozinhas tenham acesso às histórias. Cada uma pode ouvir no próprio ritmo, repetir trechos e escolher como expressar suas ideias. A proposta pode ser adaptada a diferentes idades e culturas, com narrativas diversas e atividades variadas. Para incluir crianças com deficiência, é importante considerar suas necessidades, oferecer controle de volume, recursos visuais ou táteis, apoio individual e alternativas ao uso dos fones.",
+      "percurso": "Ao longo do semestre, eu e o Alessandro desenvolvemos a proposta e tomamos decisões sobre os materiais e a forma de apresentar os audiolivros. As conversas e os testes ajudaram a perceber a importância de tornar a experiência acessível, prática e interessante para as crianças. O percurso também trouxe mudanças e aprendizados, mostrando que ouvir histórias pode abrir espaço para a imaginação, a conversa e diferentes formas de criação.",
+      "referencias": "As principais referências foram uma conversa com a professora Mary, que ajudou com orientações e ideias para o desenvolvimento do projeto. Os livros pensamos em algo que cita a autoidentificação e reconhecimento.",
+      "especificos": {
+        "achado": "A conversa com a professora Mary ajudaram a refletir sobre maneiras de aproximar as crianças da literatura. A proposta parte da ideia de que ouvir histórias pode tornar esse contato mais acessível e despertar curiosidade e a criatividade, inclusive em crianças que ainda não leem sozinhas.",
+        "versoes": "A migração para o Bluetooth foi importante pois, ao mesmo tempo que está escutando o conto pelo fone, tinha como  ver as ilustrações pela tela do celular, sendo assim, mostrando que os desenhos também são importantes pra criança desenvolver essa parte e se encantar por essa parte de leitura! Apenas com o cartão de memória não teria como fazer essa façanha. Os feedback foram bons, a mudança houve porque o cartão de memória estava difícil de manusear.",
+        "dimensoes": "Disposição e prazer: a criança pode escolher uma história e explorá-la de forma descontraída.\n\nContexto digital: o fone e o cartão de memória facilitam o acesso aos audiolivros.\n\nDiferentes ritmos: cada criança pode ouvir no próprio tempo e, quando possível, repetir trechos.\n\nSegurança para tentar: não existe uma interpretação única; a criança pode expressar o que pensou por meio da fala, do desenho ou de uma criação própria.",
+        "espacos": "Na sala de aula, a proposta pode se conectar às atividades pedagógicas e aos conteúdos trabalhados. Em bibliotecas e espaços culturais, pode ser uma experiência mais livre de descoberta, aproximando as crianças das histórias e do acervo.",
+        "integracao": "A proposta pode fazer parte de rodas de histórias, momentos de escuta ou oficinas criativas em bibliotecas escolares, bibliotecas públicas e espaços como a Biblioteca da Brasital. Para realizá-la, seriam necessários fones higienizados, aparelho compatível, cartões de memória com audiolivros, um espaço tranquilo e um mediador para apoiar as crianças. Depois da escuta, o grupo poderia conversar, desenhar ou criar novos finais para as histórias."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1bH-q0w0BFr4pmJljTJYTcnrLJKred0fJ&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1zRjY_0qrCq7W3onYhhSoewbEgZeAMCja&sz=w1600",
+          "alt": "Durante a amostra de artes, está sendo explicado sobre o protótipo e seu objetivo (foto 1 de 2).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1f-QXAFplL7mgfQFQQ33NQTKxmMjsp3hO&sz=w1600",
+          "alt": "Durante a amostra de artes, está sendo explicado sobre o protótipo e seu objetivo (foto 2 de 2).",
+          "legenda": ""
+        }
+      ],
+      "video": null,
+      "audios": [
+        "https://drive.google.com/file/d/1LfDpKNeCyblcHDCqqwqrSXRi3ygUA882/view",
+        "https://drive.google.com/file/d/1paqIDUAtuLv-dKy6RYHfhu3bcL5I60tA/view"
+      ],
+      "anexos": [],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-isabella-oliveira-martins",
+      "turma": "PED4",
+      "nome": "Isabella Oliveira Martins",
+      "integrantes": [
+        "Individual"
+      ],
+      "resumo": "Um conjunto de peças e de papel, com base de personagens humanos e complementos para customiza-los. Destinado as crianças do fundamental, mas adequado à qualquer faixa etária. A proposta é permitir que os alunos se sintam mais \"próximos\" das historias, ao criarem personagens vinculados a elas. (*As peças também possibilitam ao professor trabalhar questões como inclusão e diversidade em sala)",
+      "tipos": [
+        "Jogo",
+        "Brinquedo",
+        "Brincadeira ou vivência",
+        "Espaço brincante ou de leitura",
+        "Material ou kit de apoio"
+      ],
+      "pergunta": "Como motivar a leitura das crianças de uma forma criativa?",
+      "publico": [
+        "Crianças de 2 a 5 anos",
+        "Crianças de 5 a 9 anos",
+        "Crianças de 9 a 12 anos"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Praça ou espaço público",
+        "Casa e família"
+      ],
+      "como_funciona": "Uma proposta para trabalhar com as peças é a identidade das crianças, a partir deste tema: A atividade começaria com a leitura de livros sobre diversidade e aceitação, como \"Não faz mal ser diferente\". Em seguida, os alunos participam de uma roda de conversa para discutir o que entenderam da leitura. Depois, cada criança recebe um modelo de corpo humano em papel e peças para criar seus próprios personagens. As criações são apresentadas em uma roda, onde cada aluno explica suas escolhas. O educador, após observar as criações, pode introduzir novas leituras para aprofundar o tema da diversidade. Os materiais incluem papéis, tintas, e livros infantis sobre respeito às diferenças. A atividade é flexível em duração e é destinada à Educação Infantil, combinando momentos individuais e coletivos. O educador atua como facilitador, garantindo autonomia e intervindo quando necessário para combater estereótipos e promover a autoimagem positiva.",
+      "acolhimento": "A proposta pedagógica valoriza as características das crianças na Educação Infantil ao combinar Aprendizagem Criativa com materiais lúdicos variados.\nPara crianças com deficiência, a atividade inclui modelos inclusivos, como figuras com cadeira de rodas e outros acessórios, promovendo representatividade. Para aquelas que ainda não leem sozinhas, o educador pode ler em voz alta ou permitir manuseio livre de livros ilustrados. As atividades são táteis e visuais, permitindo a expressão oral sem a necessidade de leitura por parte das crianças.\nA proposta também considera diferentes ritmos e idades, oferecendo acesso gradual e a liberdade de criação sem regras rígidas. Além disso, as atividades usam peças em branco e variados penteados e vestimentas, permitindo que cada criança expresse sua identidade e reconheça a diversidade cultural de seus colegas.",
+      "percurso": "",
+      "referencias": "Para a temática escolhida (Identidade):\n1. Relações Étnico-Raciais e Pacto da Branquitude\nCida Bento: Conceitua o “pacto da branquitude” e os pactos narcísicos como alianças inconscientes que mantêm privilégios brancos e silenciam o racismo.\nLia Vainer Schucman: Analisa a branquitude como uma norma cultural que estabelece o padrão branco como \"universal\".\nCristina Teodoro Trinidad: Demonstra como crianças na Educação Infantil já assimilam hierarquias raciais e o uso estigmatizante do \"lápis cor de pele\".\nFrantz Fanon: Fundamenta a crítica ao apagamento e enfraquecimento contínuo da identidade negra perante o padrão branco.\nCarolina de P. T. Duarte: Defende que a educação antirracista deve ser contínua e cotidiana, criticando ações restritas a datas como o 20 de novembro.\n\n2. Aprendizagem Criativa e Avaliação Formativa\nMitchel Resnick: Apresenta a metodologia da “Aprendizagem Criativa” centrada nos “4 Ps” (Projetos, Paixão, Pares e Pensar brincando) e em estruturas flexíveis (\"pisos baixos e tetos altos\").\nMarily Chaves Orsolon:Destaca como atividades investigativas e práticas aumentam a atenção e o engajamento dos alunos.\nBenigna M. de F. Villas Boas: Conceitua a “avaliação formativa” como um processo contínuo e qualitativo de acompanhamento da aprendizagem.\nEmily C. F. Cordeiro & Regina L. C. de Buriasco: Fundamentam a “observação intencional” docente como ferramenta para nortear intervenções pedagógicas.\n\n3. Literatura Infantil Paradidática\nTodd Parr (Não faz mal ser diferente): Sensibilização inicial e direta sobre o respeito à diversidade.\nPernilla Stalfelt (Quem é você?): Leitura sobre tolerância e superação de estereótipos.\nAlexandre Rampazo (A cor de Coraline): Desconstrução da expressão \"lápis cor de pele\".\nPaloma Monteiro & Daniel Gnattali (Os mil cabelos de Ritinha): Valorização e exaltação de penteados crespos e cacheados.\nbell hooks (A pele que eu tenho): Fortalecimento da autoimagem e valorização da ancestralidade negra.\n\n4. Marcos Normativos\nLei nº 10.639/2003: Torna obrigatória a inclusão da História e Cultura Afro-Brasileira no currículo escolar.\nLDB (Lei nº 9.394/1996): Define a função da Educação Infantil em complementar a ação da família e da comunidade.",
+      "especificos": {
+        "achado": "O estudo se baseia na proposta de uma educação antiracista e se estrutura a partir de uma analise lúdica de como as crianças de identificam. A leitura esta articulada a uma atividade prática que chama a atenção das crianças e busca redirecionar esse interesse para a leitura.",
+        "versoes": "Sem alterações",
+        "dimensoes": "A atividade permite que o aluno faça a atividade do seu modo, sem pressionar por um resultado único, o que espera-se que desperte interesse pela atividade, seja proveitoso, não esta vinculado a meios digitais, apesar de poder contar com seu apoio para acessar livros que não estejam disponíveis fisicamente, não é imposto um padrão de resultado, sendo uma forma de adequar diferentes ritmos e dar a segurança de tentar.",
+        "espacos": "é notável o interesse pelas peças e a montagem do personagem, infelizmente sem uma mediação a leitura acaba por ser desconsiderada.",
+        "integracao": "Pode ser apresentado como uma oficina, onde seria seguido todas as etapas da atividade, com leitura, roda de conversa, apoio e intervenção de um educador no decorrer da atividade, ou como uma atividade livre, onde as crianças teriam acesso aos livros e as peças da atividade e poderiam criar o que quiserem, com a supervisão de quem estivesse acompanhando elas, neste caso teria uma folha explicando do que se trata aqueles materiais, sendo preciso:\nKits de papelaria, materiais artísticos, e acervo literário sobre diversidade. Educador(a) mediador(a) de leitura e equipe de apoio logístico. Áreas acolhedoras para rodas de conversa, mesas de criação e espaço para exposição dos trabalhos."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=10KlDTcLL3grsC3hWiCg_i_dl3jwH-UY-&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=123-EHNR1DF1NahXvxNrVs4FEeM3I6r_2&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 1 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1rtJmvOEDzVjE_-DfdXJCMzcK1nFg1-_R&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 2 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1Oxke2BSLCUsYJm38lY2Nm_gShDQvcx0z&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 3 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1oJS2H6VtfZXyW5lzzvMjGJtoaoU-US9T&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 4 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1YZ1oMA3yUp41iIxVclwdriYTr4WqY88V&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 5 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=17XuXKmsjc66hPhywobOCdc6q8mZKsUUd&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 6 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1Ud6cJVbkoGMNeB2l_aNiUTiYp_Wc0WGT&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 7 de 8).",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1aYJnpwb1AB27L-h4VZ60BrUqcRXFtI2D&sz=w1600",
+          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 8 de 8).",
+          "legenda": ""
+        }
+      ],
+      "video": null,
+      "audios": [],
+      "anexos": [],
+      "links": [],
+      "licenca": ""
+    },
+    {
+      "id": "ped4-o-ultimo-sussurro-do-rio",
+      "turma": "PED4",
+      "nome": "O Último Sussurro do Rio",
+      "integrantes": [
+        "Andrew Gonçalves",
+        "Bruno Cordeiro",
+        "Isadora Silva",
+        "Ana Luiza Fernandes"
+      ],
+      "resumo": "A metodologia utiliza o RPG como ferramenta de aprendizagem e desenvolvimento humano, incentivando crianças e adolescentes a ler, escrever, imaginar e cooperar por meio de aventuras coletivas. Busca desenvolver criatividade, autonomia e habilidades socioemocionais, despertando o interesse pela literatura e valorizando cada etapa do aprendizado.",
+      "tipos": [
+        "Jogo",
+        "Brincadeira ou vivência",
+        "Projeto de educação e cultura"
+      ],
+      "pergunta": "Conversando com pessoas que já jogam RPG para entender o que faz a leitura e a escrita serem tão interessantes dentro dessa prática, a ponto de dar vontade de continuar lendo, criando e registrando histórias.",
+      "publico": [
+        "É adaptável para todos os públicos e idades"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Praça ou espaço público",
+        "Casa e família",
+        "Formação de professores"
+      ],
+      "como_funciona": "Materiais: dados, papéis e lápis \nTempo: de 5 a 8 sessões que podem durar de 2h a 3h",
+      "acolhimento": "A proposta acolhe todas as crianças respeitando seus ritmos, idades e necessidades. As atividades podem ser adaptadas para crianças com deficiência e para aquelas que ainda não leem ou escrevem sozinhas, utilizando desenhos, imagens, falas e leituras compartilhadas. Também valoriza diferentes culturas e experiências, garantindo que todos possam participar, colaborar e se sentir protagonistas da aventura.",
+      "percurso": "Decidimos usar o RPG desde o início, apenas definimos um tema e pesquisamos melhor sobre o assunto",
+      "referencias": "Ailton Krenak, sistema de RPG Dadinhos, Dungeons & Dragões e Ordem Paranormal",
+      "especificos": {
+        "achado": "Entrevistamos três pessoas que não tinham o hábito da leitura e da escrita antes de começar a jogar RPG. Nas conversas, apareceram cinco elementos com bastante frequência:\n● Expressão artística e visual: o prazer de desenhar personagens, criaturas, objetos e cenários, transformando imagens que estão na imaginação em algo concreto.\n● Liberdade criativa: a possibilidade de inventar personagens, mundos, soluções e narrativas, com espaço para experimentar, criar e usar a imaginação.\n● Curiosidade e mistério: pistas, enigmas e acontecimentos desconhecidos despertam a vontade de investigar, interpretar e descobrir o que vem depois.\n● Imersão e pertencimento: a sensação de fazer parte de um universo vivo, em que as escolhas dos participantes influenciam o que acontece. O jogador não fica só assistindo: ele participa da história.\n● Satisfação e recompensa: a sensação de conquista ao superar desafios e terminar uma aventura, percebendo que as próprias ações ajudaram a chegar àquele resultado.\nA principal percepção foi que, no RPG, ler e escrever quase nunca são atividades sem propósito. O jogador lê para entender regras e situações, encontrar informações e descobrir pistas; escreve para criar personagens, comunicar ideias e participar da narrativa. A leitura e a escrita passam a ser caminhos para viver algo que realmente desperta seu interesse.",
+        "versoes": "Seguimos com uma versão única, sem mudanças.",
+        "dimensoes": "Disposição e prazer: o RPG transforma a leitura e a escrita em atividades divertidas, despertando a curiosidade e a vontade de aprender.\nContexto digital: a proposta valoriza a imaginação, a interação presencial e a criação de histórias em grupo, oferecendo uma experiência além das telas.\nDiferentes ritmos: respeita o tempo de aprendizagem de cada criança, adaptando regras, textos e desafios às suas necessidades.\nSegurança para tentar: permite errar, experimentar e buscar novas soluções sem medo de julgamentos, valorizando o esforço e a participação de todos.",
+        "espacos": "O que muda é a forma de desenvolver a atividade de acordo com cada ambiente:\nNa escola: o RPG pode ser integrado aos conteúdos escolares e aos objetivos de aprendizagem.\nNa biblioteca: ganha maior aproximação com os livros, a leitura e a literatura.\nNo espaço cultural: permite explorar diferentes culturas, histórias, experiências e formas de expressão.\nAssim, o projeto se adapta a cada espaço, aproveitando suas possibilidades e mantendo o objetivo de estimular a leitura, a escrita, a criatividade e a socialização.",
+        "integracao": "A proposta pode ser incluída na programação desses espaços por meio de oficinas de RPG, encontros de criação de histórias e atividades de leitura e escrita. Para isso, seriam necessários materiais como livros, fichas de personagens, dados, lápis, papéis e mapas; pessoas como um educador ou mediador e auxiliares; e um espaço tranquilo, acessível e organizado para atividades em grupo. Assim, o RPG pode se tornar uma atividade cultural e educativa que aproxima as crianças da leitura, da criatividade e da literatura."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1ok-RZ3Gfdi8gl3s7rocjkg-3ETRGuUOS&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1JF5gzZn8OtWj6n6qkpyPzmBRIWe89ayX&sz=w1600",
+          "alt": "Mapa do Território do Rio Doce: Ilustração de um mapa fictício inspirado no território do Rio Doce, com rios, florestas, aldeias, cachoeira, montanhas e territórios indígenas identificados.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1yF-6kNFSdhFHP3KsPipOPFubUqsd_C9-&sz=w1600",
+          "alt": "Planejamento da metodologia RPG: Fotografia de um caderno com um mapa mental sobre a criação de uma metodologia inspirada em RPG, destacando educação antirracista, cultura, leitura dinâmica, desafios literários e desenvolvimento interpessoal.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1xVdXPOHcb0G9MlD6WMMZcGtohBqI5GZq&sz=w1600",
+          "alt": "Cartas de habilidades do RPG: Conjunto de nove cartas ilustradas com habilidades dos personagens, como Percepção Natural, Pulso Vital, Passos Silenciosos, Barreira Elemental, Salto Fantasma e Explosão de Luz.",
+          "legenda": ""
+        }
+      ],
+      "video": null,
+      "audios": [],
+      "anexos": [
+        "https://drive.google.com/file/d/1Qsk9JQ2Xi6ne-eLVcY_BhESAjJWS6-vI/view",
+        "https://drive.google.com/file/d/1rg7YKE-dn8gK3_PwcjRnuyqnFIuUeO37/view",
+        "https://drive.google.com/file/d/1Y8t0Wg5Mcd0BcDl-I94YbaDOtqUbqjx7/view"
+      ],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-universo-literario",
+      "turma": "PED4",
+      "nome": "Universo Literário",
+      "integrantes": [
+        "Kevin Luciano da Silva"
+      ],
+      "resumo": "O projeto Universo Literário propõe um álbum de figurinhas literárias para incentivar a leitura infantil de forma lúdica e criativa. A cada livro lido, a criança recebe uma figurinha, registra a sinopse e coleciona dois cards relacionados à história, desenvolvendo o gosto pela leitura, a interpretação e a escrita.",
+      "tipos": [
+        "Material ou kit de apoio"
+      ],
+      "pergunta": "O projeto surgiu da intenção de incentivar o hábito da leitura entre as crianças de maneira lúdica, criativa e atrativa. A proposta busca transformar cada leitura em uma experiência divertida e colecionável, por meio de um álbum de figurinhas literárias, estimulando o interesse pelos livros, a interpretação, a escrita e a criatividade.",
+      "publico": [
+        "Crianças de 2 a 5 anos",
+        "Crianças de 5 a 9 anos",
+        "Crianças de 9 a 12 anos",
+        "Famílias e comunidade"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Casa e família"
+      ],
+      "como_funciona": "A proposta é destinada a crianças de diferentes faixas etárias, respeitando seus ritmos de aprendizagem, níveis de leitura e particularidades. As atividades poderão ser adaptadas para crianças que já leem e escrevem sozinhas e também para aquelas que necessitam do auxílio de um mediador.",
+      "acolhimento": "O álbum permite diferentes formas de participação: crianças que ainda não leem ou escrevem sozinhas poderão contar com o auxílio do mediador, utilizando desenhos, relatos orais ou registros feitos com ajuda. Também poderão ser realizadas adaptações para crianças com deficiência, garantindo acessibilidade e participação. Além disso, a diversidade cultural será valorizada por meio de histórias que representem diferentes povos, culturas, identidades e realidades, promovendo inclusão, respeito e pertencimento.",
+      "percurso": "Somente eu",
+      "referencias": "Literatura infantil: Coraline, de Neil Gaiman; O Pequeno Príncipe, de Antoine de Saint-Exupéry; A Raposa e a Estrela, de Coralie Bickford-Smith; e Amoras, de Emicida.\nCinema e animação: Coraline e o Mundo Secreto, Divertida Mente e O Menino e o Mundo.\nExperiências e referências visuais: álbuns de figurinhas tradicionais, coleções de cards, ilustrações infantis e materiais lúdicos de incentivo à leitura.\nReferências pedagógicas: literatura infantil como ferramenta de imaginação, criatividade, desenvolvimento da linguagem e formação de leitores.\nAssim, você demonstra que a proposta reúne diferentes universos literários, visuais e pedagógicos para criar uma experiência de leitura colecionável, inclusiva e divertida.",
+      "especificos": {
+        "achado": "As observações e referências utilizadas apontam que as crianças tendem a se interessar mais pela leitura quando ela é apresentada de forma divertida, interativa e próxima de seus interesses. Elementos visuais, personagens cativantes, histórias envolventes e atividades que permitam a participação despertam a curiosidade e a imaginação. Por isso, surgiu a ideia de criar um álbum de figurinhas literárias, tornando cada leitura uma experiência prazerosa, participativa e colecionável.",
+        "versoes": "A primeira ideia foi uma trilha da leitura, mas ai depois pensando bem e tentando ter ideias diferentes, eu tive a ideia de um álbum de figurinhas. (não tive retorno da minha ideia)",
+        "dimensoes": "Disposição e prazer: tornar a leitura divertida e colecionável.\nContexto digital: complementar os livros físicos com recursos digitais.\nDiferentes ritmos: respeitar o tempo e as necessidades de cada criança.\nSegurança para tentar: incentivar a participação sem medo de errar ou ser julgada.",
+        "espacos": "A proposta pode ser realizada em bibliotecas, escolas e espaços culturais, ampliando o contato das crianças com os livros. Nesses ambientes, o álbum promove a leitura coletiva, a troca de experiências e o acesso a diferentes histórias, tornando a literatura mais acessível, interativa e divertida.",
+        "integracao": "A proposta pode integrar a programação de bibliotecas, escolas, livrarias e espaços culturais por meio de oficinas e encontros de leitura. Seriam necessários livros infantis, álbuns, figurinhas, cards, materiais de escrita e desenho, um espaço acolhedor e mediadores de leitura para orientar as crianças e incentivar a participação."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1uGJKYUugZgP7Tp_C3gPywBoX8MNN2oaK&sz=w1600",
+      "fotos": [],
+      "video": null,
+      "audios": [],
+      "anexos": [
+        "https://drive.google.com/file/d/1d4Y9n6b31nMTtkjBNtgJ8Nn3cUR4T7rS/view"
+      ],
       "links": [],
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
     },
