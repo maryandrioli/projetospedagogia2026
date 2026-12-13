@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotos das apresentações · Galeria de projetos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="envoltorio">
+      <a class="marca" href="index.html">
+        <svg class="marca-sinal" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="2" width="14" height="14" rx="3" fill="#f39223" transform="rotate(10 9 9)"/><circle cx="25" cy="9" r="6" fill="none" stroke="#d4e026" stroke-width="4"/><circle cx="9" cy="25" r="6" fill="#1fa89a"/><rect x="19" y="19" width="12" height="12" rx="2" fill="#6a2c91"/></svg>
+        <span>Galeria de projetos<small>Pedagogia · IFSP São Roque</small></span>
+      </a>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="ped2.html">PED2</a>
+        <a href="ped4.html">PED4</a>
+        <a href="fotos.html" aria-current="page">Fotos</a>
+        <a href="index.html#avaliar">Avaliar</a>
+      </nav>
+    </div>
+  </header>
+
+  <style>
+    .mosaico { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; margin: 24px 0; }
+    .mosaico a { display: block; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; background: var(--linha); box-shadow: var(--sombra); }
+    .mosaico img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .2s; }
+    .mosaico a:hover img, .mosaico a:focus img { transform: scale(1.05); }
+    .selo-turma { display: inline-block; font-family: var(--fonte-titulo); font-weight: 600; background: var(--turquesa); color: #fff; padding: 4px 14px; border-radius: 999px; margin-bottom: 10px; }
+  </style>
+
+  <main>
+    <section class="abertura">
+      <div class="envoltorio">
+        <p class="sobretitulo">Licenciatura em Pedagogia · IFSP, câmpus São Roque · 2026</p>
+        <h1>Fotos das apresentações</h1>
+        <p class="chamada">Registros das apresentações dos projetos das turmas PED2 e PED4. Clique em uma foto para abri-la em tamanho original.</p>
+      </div>
+    </section>
+    <div id="turmas-fotos"></div>
+  </main>
+
+  <footer class="rodape">
+    <div class="envoltorio">
+      <p>Licenciatura em Pedagogia · Instituto Federal de São Paulo, câmpus São Roque<br>Organização: Profa. Dra. Mary Grace Pereira Andrioli - <a href="mailto:maryg@ifsp.edu.br">maryg@ifsp.edu.br</a></p>
+      <p>Materiais publicados com autorização dos grupos, sob as licenças indicadas em cada projeto.<br><span id="atualizado"></span></p>
+    </div>
+  </footer>
+
+  <script>
+    fetch('data/fotos.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (dados) {
+      var alvo = document.getElementById('turmas-fotos');
+      dados.turmas.forEach(function (t, n) {
+        var secao = document.createElement('section');
+        secao.className = 'secao' + (n % 2 ? '' : ' secao-suave');
+        secao.id = t.turma.toLowerCase();
+        var html = '<div class="envoltorio"><span class="selo-turma">' + t.turma + '</span><h2>' + t.titulo + '</h2><div class="mosaico">';
+        t.fotos.forEach(function (id, i) {
+          html += '<a href="https://drive.google.com/file/d/' + id + '/view" target="_blank" rel="noopener">' +
+                  '<img src="https://drive.google.com/thumbnail?id=' + id + '&sz=w600" alt="Foto ' + (i + 1) + ' da apresentação de ' + t.turma + '" loading="lazy" referrerpolicy="no-referrer"></a>';
+        });
+        html += '</div><a class="botao" href="https://drive.google.com/drive/folders/' + t.pasta + '" target="_blank" rel="noopener">Ver todas as fotos de ' + t.turma + ' no Drive <span aria-hidden="true">→</span></a></div>';
+        secao.innerHTML = html;
+        alvo.appendChild(secao);
+      });
+    });
+  </script>
+</body>
+</html>
