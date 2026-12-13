@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T14:04:13+00:00",
+  "atualizado_em": "2026-12-13T03:45:46+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -435,6 +435,105 @@
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
     },
     {
+      "id": "ped4-construindo-historias",
+      "turma": "PED4",
+      "nome": "Construindo Histórias",
+      "integrantes": [
+        "Daiana dos Santos Silverio",
+        "Gabriel Magalhães Longo",
+        "Lara Vitória Machado Prado",
+        "Laysla Luara Silva Germano",
+        "Yara Vitória dos Santos Lemes"
+      ],
+      "resumo": "O projeto construindo histórias propõe aproximar as crianças da literatura \ninfantil de maneira criativa e sensorial. Por meio de personagens, cenários e elementos \nque representam as histórias de livros, as crianças podem tocar, visualizar e explorar as \nnarrativas, estimulando a imaginação, a criatividade, e o interesse pela leitura. A \nproposta é destinada a crianças de diferentes idades",
+      "tipos": [
+        "Espaço brincante ou de leitura"
+      ],
+      "pergunta": "A motivação surgiu a partir da proposta da professora de desenvolver uma atividade  que incentivasse a leitura. Pensamos em como tornar esse momento mais atrativo e  significativo, permitindo que as crianças não apenas visualizem os personagens nos  livros, mas também possam tocá-los, manuseá-los e interagir com eles. A ideia de dar  vida aos personagens e aos cenários surgiu da vontade de tornar a leitura uma  experiência mais participativa, na qual as crianças possam explorar as histórias, criar  novas narrativas e desenvolver a imaginação e o prazer pela leitura.",
+      "publico": [
+        "crianças de diferentes idades e seus familiares"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu"
+      ],
+      "como_funciona": "A proposta consiste em disponibilizar livros acompanhados de personagens, cenários e \nelementos que representem as histórias, permitindo que as crianças explorem os \nmateriais enquanto realizam a leitura. A ideia é que cada criança possa escolher um \nlivro e interagir com seus elementos, mas a atividade também pode acontecer em \nduplas ou pequenos grupos, de acordo com o interesse das crianças. \nPara a construção do protótipo, foram utilizados biscuit, papelão, tinta guache, tesoura \ne cola. A proposta inicial é produzir os personagens em biscuit, mas futuramente \ntambém pretendemos utilizar a impressora 3D, conforme a disponibilidade dos \nrecursos. Os demais elementos serão confeccionados de acordo com os cenários e as \nnecessidades de cada história. \nA atividade não possui um tempo de duração definido, pois sua proposta é \nproporcionar uma exploração livre. Assim, cada criança poderá permanecer com os \nmateriais pelo tempo que desejar, respeitando seu interesse e envolvimento com a \nhistória. Da mesma forma, não existe um número fixo de participantes, permitindo \ntanto a exploração individual quanto a interação entre duas ou mais crianças, que \npoderão compartilhar os materiais, criar narrativas e explorar as histórias juntas. \nO professor ou adulto responsável terá o papel de mediador, apresentando os \nmateriais e incentivando as possibilidades de exploração, despertando a curiosidade \ndas crianças. Também poderá apresentar as cartas com sugestões de utilização, que \nservirão como apoio e inspiração para novas brincadeiras e construções de histórias. \nSua participação será de mediação e incentivo, acompanhando as descobertas das \ncrianças sem limitar sua criatividade ou determinar uma única maneira de utilizar os \nmateriais.",
+      "acolhimento": "A nossa proposta irá acolher crianças de diferentes idades e também respeitar os \nritmos de aprendizagem, permitindo que cada uma explore os livros e os materiais de \nacordo com suas possibilidades, interesses e curiosidades. Para as crianças que ainda \nnão leem sozinhas, a atividade poderá ser aproveitada por meio das ilustrações, dos \npersonagens e dos cenários. A intenção não é obrigar a criança a realizar a leitura, mas \npermitir que ela explore o material livremente, construindo sua própria compreensão \nda história por meio daquilo que consegue visualizar e interpretar. Caso a criança \ndemonstre interesse ou necessidade de auxílio, o professor poderá realizar a leitura e \nacompanhá-la nesse processo. Queremos que cada criança se sinta confortável para \nexplorar no seu próprio tempo, respeitando sua autonomia e suas escolhas. \nEm relação às crianças com TEA, TDAH e outras necessidades específicas, acreditamos \nque a proposta apresenta possibilidades de adaptação, principalmente por oferecer \ndiferentes formas de interação e exploração. Entretanto, reconhecemos que ainda \nprecisamos desenvolver estratégias e recursos que contemplem melhor as \nparticularidades de cada criança, incluindo aquelas com deficiência visual e outras \ndeficiências. \nQuanto às diferentes culturas, nossa intenção é trabalhar com livros de diversos temas, \norigens e contextos culturais, permitindo que as crianças tenham contato com \ndiferentes histórias, personagens e realidades. Dessa forma, buscamos construir uma \nproposta flexível, que possa ser adaptada para acolher a diversidade presente no \nambiente escolar.",
+      "percurso": "Com o desenvolvimento do projeto, aprendemos que uma ideia pode crescer e se \ntornar ainda melhor quando conta com a contribuição de todo o grupo. Também \npercebemos que, por termos personalidades e opiniões fortes, precisamos melhorar \nnossa comunicação, exercitar a escuta, respeitar diferentes pontos de vista e estar mais \nabertos às trocas durante a construção de um trabalho coletivo. \nEm relação à proposta, aprendemos ainda mais sobre a importância de aproximar as \ncrianças da leitura desde cedo, mostrando que o contato com os livros pode ir muito \nalém de ler palavras e observar ilustrações. A leitura também pode envolver \ndescobertas, imaginação, criatividade e experiências sensoriais. Entendemos que \nproporcionar às crianças a oportunidade de tocar, explorar, criar e dar vida às histórias \npode despertar sua curiosidade e contribuir para que desenvolvam uma relação mais \nprazerosa e significativa com os livros.",
+      "referencias": "Ligamos a BNCC, principalmente na parte sobre os campos de experiência, “ escuta, \nfala, pensamento e imaginação, pois irá dizer sobre a importância do contato das \ncrianças com diferentes formas de expressão, além de utilizarmos as aulas sobre \nmetodologias inovadoras visando as diferentes maneiras e possibilidades de ensinar.",
+      "especificos": {
+        "achado": "Para nós, acreditamos que o protagonismo que as crianças têm ao ler um livro \ndesperta o desejo de ler mais, principalmente em crianças maiores, momentos nas \nquais são elas, a leitura e a própria imaginação, sem ninguém para dizer o jeito certo \nde ler ou de conduzir o pensamento e imaginação dessa criança. Para as crianças \nmenores acreditamos que seja pela curiosidade e vontade de codificar as letras \nentendendo que elas significam, para elas são como conquistas.",
+        "versoes": "A primeira versão da nossa proposta surgiu a partir da ideia de dar vida aos elementos \npresentes nos livros infantis, permitindo que as crianças pudessem não apenas \nvisualizar as histórias pelas ilustrações, mas também tocar, manusear e interagir com \nos personagens e cenários. Inicialmente, porém, nossa ideia estava um pouco limitada, \npois ainda não havíamos pensado em outras possibilidades de exploração do material. \nAo apresentarmos a proposta à professora, recebemos como feedback a sugestão de \nincluir cartas com incentivos e possibilidades de utilização dos materiais. Ela também \nnos orientou a ampliar a ideia, para que não ficássemos presos a uma única forma de \ndesenvolver a atividade. A partir dessas contribuições, passamos a pensar em uma \nproposta mais aberta, na qual cada livro pudesse ter sua própria caixa com os \nelementos da história, acompanhada de cartas que poderiam ser utilizadas em \ndiferentes caixas, trazendo sugestões para explorar os personagens, os cenários e as \nnarrativas. \nPara desenvolver o protótipo, optamos por não utilizar uma história já existente, pois \nnão queríamos privilegiar um livro específico. Por isso, criamos uma história de autoria \nprópria, sobre animais que vivem em uma fazenda. A partir dela, confeccionamos os \nelementos que compõem a narrativa, dando vida aos personagens e ao ambiente, com \na representação da fazenda, do fazendeiro, das árvores, do lago, dos pássaros e dos \nanimais. \nDessa forma, o protótipo passou a representar melhor a proposta que queremos \ndesenvolver: criar diferentes caixas de histórias, com elementos que permitam às \ncrianças explorar o universo de cada livro, acompanhadas de cartas que incentivem \nnovas formas de interação e brincadeira.",
+        "dimensoes": "1. Disposição e prazer: A proposta busca despertar o interesse pela leitura de maneira \ndivertida, permitindo que as crianças toquem, manuseiem os personagens e explorem \nos cenários das histórias, tornando o contato com os livros mais prazeroso. \n2. Contexto digital: Não desenvolvemos nenhuma estratégia específica relacionada ao \ncontexto digital. Nossa proposta foi pensada para proporcionar uma experiência física e \nsensorial com os livros e os materiais, mas não discutimos como integrar ou trabalhar \ndiretamente com as tecnologias digitais. \n3. Diferentes ritmos: A atividade respeita os diferentes ritmos de aprendizagem, pois \ncada criança poderá explorar os materiais de acordo com suas possibilidades e \ninteresses, sem a obrigação de ler sozinha ou seguir uma única maneira de realizar a \natividade. \n4. Segurança para tentar: A proposta permite que as crianças experimentem, criem e \nexplorem livremente, sem medo de errar, já que não existe uma forma correta ou única \nde utilizar os materiais. O professor atua como mediador, incentivando as descobertas \nsem limitar a criatividade.",
+        "espacos": "Bom, quando a proposta sai da sala de aula e chega a uma biblioteca ou espaço \ncultural, ela passa a ter a possibilidade de alcançar mais crianças e diferentes públicos. \nNesse contexto, os materiais podem ficar disponíveis para exploração livre, sem \ndepender de uma atividade conduzida pelo professor. Além disso, a proposta pode \nincentivar o contato com os livros em outros ambientes, permitindo que as crianças \ncompartilhem histórias, interajam entre si e descubram novas formas de se aproximar \nda leitura.",
+        "integracao": "Bom, quando a proposta sai da sala de aula e chega a uma biblioteca ou espaço \ncultural, ela passa a ter a possibilidade de alcançar mais crianças e diferentes públicos. \nNesse contexto, os materiais podem ficar disponíveis para exploração livre, sem \ndepender de uma atividade conduzida pelo professor. Além disso, a proposta pode \nincentivar o contato com os livros em outros ambientes, permitindo que as crianças \ncompartilhem histórias, interajam entre si e descubram novas formas de se aproximar \nda leitura."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1JRxjtRHIfqNvNXiRtHTcIrozWxlSLh0S&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1qrN9HRQSq-jucSoyO-mM1HR0om8t5aOG&sz=w1600",
+          "alt": "Cenário interativo de uma fazenda, com fundo ilustrado de céu e campo verde. Há personagens representando trabalhadores da fazenda e animais como porco, ovelha, galinha e vaca.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1joM9K0bWNlgbUjNkvW2MhmWrg7oZCq_o&sz=w1600",
+          "alt": "Visão geral da maquete da fazenda, composta por celeiro, árvores, lago, plantações, animais e personagens. Na parte da frente, aparecem dois animais confeccionados em biscuit, um cachorro e um gato.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1RtkGM1NCbqVhVoWtMphkn8riAL4SU-OK&sz=w1600",
+          "alt": "Peças artesanais de um sol dourado e uma lua azul, ambos decorados com glitter, sobre uma folha com desenhos de nuvens.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1zjtcPz5H_AOL1vOAwlU1Rb00xiqu-_zL&sz=w1600",
+          "alt": "Fotografia de uma mesa com os materiais utilizados na confecção do recurso pedagógico, incluindo papelão, tintas, tesoura, estilete, cola e peças do cenário em construção.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=10PMXlt-lco4UEc3NsuH7jKtI-IVBAKjV&sz=w1600",
+          "alt": "Exposição do livro Esses bichos maluquinhos?, de Pedro Bandeira, acompanhado da maquete da fazenda, cartões ilustrados e materiais complementares utilizados na proposta.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1hVjO87pxzeS0GS2cqzorlOBLVleLKXCv&sz=w1600",
+          "alt": "5 Integrantes do grupo apresentam o trabalho e explicam a proposta pedagógica para visitantes em frente à exposição montada na biblioteca.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1X_NKu6ZM7ZisHYS7u13xO0Zr7iFjKkqx&sz=w1600",
+          "alt": "Cartões ilustrados com diferentes sugestões de exploração do cenário, como contação de histórias, criação de narrativas, participação das crianças e exploração dos personagens. Ao centro, há uma folha com a apresentação e os objetivos da proposta pedagógica.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1R8L2NxMzIh6k6UpA5K_99vfB0puSUV6Y&sz=w1600",
+          "alt": "Integrantes do grupo apresentam a proposta pedagógica na biblioteca, explicando o funcionamento do cenário interativo da fazenda para os visitantes. Sobre a mesa, estão expostos a maquete, o livro utilizado na atividade e os materiais complementares.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1xX7jchDs6Q77cTFaABBCYi7ziH2u0h84&sz=w1600",
+          "alt": "Fotografia dos cartões com sugestões de atividades para explorar o cenário, como contação de histórias, criação de narrativas, participação das crianças e exploração dos personagens. Ao centro, está o texto explicativo com a apresentação da proposta e seus objetivos pedagógicos.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=127m4C096sf7lllQuQnZaDG7ltFjp4K2r&sz=w1600",
+          "alt": "",
+          "legenda": ""
+        }
+      ],
+      "video": {
+        "url": "https://drive.google.com/file/d/1B_RJTOEJ0z5i-esX5P3WJpdvL_GJSQRd/view?usp=drive_link"
+      },
+      "audios": [],
+      "anexos": [
+        "https://drive.google.com/file/d/1ib1CpNWdz37AMTmXUqMNa9QNRShpzFAx/view",
+        "https://drive.google.com/file/d/1WXT515GhATlbRzN4wy37YXar8Pxk_kTV/view"
+      ],
+      "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
       "id": "ped4-detetives-literarios",
       "turma": "PED4",
       "nome": "Detetives Literários",
@@ -561,13 +660,13 @@
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
     },
     {
-      "id": "ped4-isabella-oliveira-martins",
+      "id": "ped4-meu-personagem",
       "turma": "PED4",
-      "nome": "Isabella Oliveira Martins",
+      "nome": "Meu Personagem",
       "integrantes": [
-        "Individual"
+        "Isabella Oliveira Martins"
       ],
-      "resumo": "Um conjunto de peças e de papel, com base de personagens humanos e complementos para customiza-los. Destinado as crianças do fundamental, mas adequado à qualquer faixa etária. A proposta é permitir que os alunos se sintam mais \"próximos\" das historias, ao criarem personagens vinculados a elas. (*As peças também possibilitam ao professor trabalhar questões como inclusão e diversidade em sala)",
+      "resumo": "Uma atividade criativa que convida os alunos a montar e personalizar personagens de papel ligados às histórias trabalhadas em sala. Destinada ao Ensino Fundamental, mas adequada para todas as idades, também oferece oportunidades para abordar temas como inclusão, diversidade e representação.",
       "tipos": [
         "Jogo",
         "Brinquedo",
@@ -589,57 +688,57 @@
         "Praça ou espaço público",
         "Casa e família"
       ],
-      "como_funciona": "Uma proposta para trabalhar com as peças é a identidade das crianças, a partir deste tema: A atividade começaria com a leitura de livros sobre diversidade e aceitação, como \"Não faz mal ser diferente\". Em seguida, os alunos participam de uma roda de conversa para discutir o que entenderam da leitura. Depois, cada criança recebe um modelo de corpo humano em papel e peças para criar seus próprios personagens. As criações são apresentadas em uma roda, onde cada aluno explica suas escolhas. O educador, após observar as criações, pode introduzir novas leituras para aprofundar o tema da diversidade. Os materiais incluem papéis, tintas, e livros infantis sobre respeito às diferenças. A atividade é flexível em duração e é destinada à Educação Infantil, combinando momentos individuais e coletivos. O educador atua como facilitador, garantindo autonomia e intervindo quando necessário para combater estereótipos e promover a autoimagem positiva.",
+      "como_funciona": "Uma proposta para trabalhar com as peças, é a identidade racial das crianças. A partir desta temática, a atividade se orienta da seguinte forma: A atividade começaria com a leitura de livros sobre diversidade e aceitação, como \"Não faz mal ser diferente\". Em seguida, os alunos participam de uma roda de conversa para discutir o que entenderam da leitura. Depois, cada criança recebe um modelo de corpo humano em papel e peças para criar seus próprios personagens. As criações são apresentadas em uma roda, onde cada aluno explica suas escolhas. O educador, após observar as criações, pode introduzir novas leituras para aprofundar o tema da diversidade. Os materiais incluem papéis, tintas, e livros infantis sobre respeito às diferenças. A atividade é flexível em duração e é destinada à Educação Infantil, combinando momentos individuais e coletivos. O educador atua como facilitador, garantindo autonomia e intervindo quando necessário para combater estereótipos e promover a autoimagem positiva.",
       "acolhimento": "A proposta pedagógica valoriza as características das crianças na Educação Infantil ao combinar Aprendizagem Criativa com materiais lúdicos variados.\nPara crianças com deficiência, a atividade inclui modelos inclusivos, como figuras com cadeira de rodas e outros acessórios, promovendo representatividade. Para aquelas que ainda não leem sozinhas, o educador pode ler em voz alta ou permitir manuseio livre de livros ilustrados. As atividades são táteis e visuais, permitindo a expressão oral sem a necessidade de leitura por parte das crianças.\nA proposta também considera diferentes ritmos e idades, oferecendo acesso gradual e a liberdade de criação sem regras rígidas. Além disso, as atividades usam peças em branco e variados penteados e vestimentas, permitindo que cada criança expresse sua identidade e reconheça a diversidade cultural de seus colegas.",
       "percurso": "",
       "referencias": "Para a temática escolhida (Identidade):\n1. Relações Étnico-Raciais e Pacto da Branquitude\nCida Bento: Conceitua o “pacto da branquitude” e os pactos narcísicos como alianças inconscientes que mantêm privilégios brancos e silenciam o racismo.\nLia Vainer Schucman: Analisa a branquitude como uma norma cultural que estabelece o padrão branco como \"universal\".\nCristina Teodoro Trinidad: Demonstra como crianças na Educação Infantil já assimilam hierarquias raciais e o uso estigmatizante do \"lápis cor de pele\".\nFrantz Fanon: Fundamenta a crítica ao apagamento e enfraquecimento contínuo da identidade negra perante o padrão branco.\nCarolina de P. T. Duarte: Defende que a educação antirracista deve ser contínua e cotidiana, criticando ações restritas a datas como o 20 de novembro.\n\n2. Aprendizagem Criativa e Avaliação Formativa\nMitchel Resnick: Apresenta a metodologia da “Aprendizagem Criativa” centrada nos “4 Ps” (Projetos, Paixão, Pares e Pensar brincando) e em estruturas flexíveis (\"pisos baixos e tetos altos\").\nMarily Chaves Orsolon:Destaca como atividades investigativas e práticas aumentam a atenção e o engajamento dos alunos.\nBenigna M. de F. Villas Boas: Conceitua a “avaliação formativa” como um processo contínuo e qualitativo de acompanhamento da aprendizagem.\nEmily C. F. Cordeiro & Regina L. C. de Buriasco: Fundamentam a “observação intencional” docente como ferramenta para nortear intervenções pedagógicas.\n\n3. Literatura Infantil Paradidática\nTodd Parr (Não faz mal ser diferente): Sensibilização inicial e direta sobre o respeito à diversidade.\nPernilla Stalfelt (Quem é você?): Leitura sobre tolerância e superação de estereótipos.\nAlexandre Rampazo (A cor de Coraline): Desconstrução da expressão \"lápis cor de pele\".\nPaloma Monteiro & Daniel Gnattali (Os mil cabelos de Ritinha): Valorização e exaltação de penteados crespos e cacheados.\nbell hooks (A pele que eu tenho): Fortalecimento da autoimagem e valorização da ancestralidade negra.\n\n4. Marcos Normativos\nLei nº 10.639/2003: Torna obrigatória a inclusão da História e Cultura Afro-Brasileira no currículo escolar.\nLDB (Lei nº 9.394/1996): Define a função da Educação Infantil em complementar a ação da família e da comunidade.",
       "especificos": {
-        "achado": "O estudo se baseia na proposta de uma educação antiracista e se estrutura a partir de uma analise lúdica de como as crianças de identificam. A leitura esta articulada a uma atividade prática que chama a atenção das crianças e busca redirecionar esse interesse para a leitura.",
+        "achado": "A temática da identidade se baseia na proposta de uma educação antiracista e se estrutura a partir de uma analise lúdica de como as crianças de identificam. A leitura esta articulada a uma atividade prática que chama a atenção das crianças e busca redirecionar esse interesse para a leitura.",
         "versoes": "Sem alterações",
         "dimensoes": "A atividade permite que o aluno faça a atividade do seu modo, sem pressionar por um resultado único, o que espera-se que desperte interesse pela atividade, seja proveitoso, não esta vinculado a meios digitais, apesar de poder contar com seu apoio para acessar livros que não estejam disponíveis fisicamente, não é imposto um padrão de resultado, sendo uma forma de adequar diferentes ritmos e dar a segurança de tentar.",
-        "espacos": "é notável o interesse pelas peças e a montagem do personagem, infelizmente sem uma mediação a leitura acaba por ser desconsiderada.",
+        "espacos": "Foi notável o interesse pelas peças e a montagem do personagem, infelizmente, sem uma mediação, a leitura acaba por ser desconsiderada.",
         "integracao": "Pode ser apresentado como uma oficina, onde seria seguido todas as etapas da atividade, com leitura, roda de conversa, apoio e intervenção de um educador no decorrer da atividade, ou como uma atividade livre, onde as crianças teriam acesso aos livros e as peças da atividade e poderiam criar o que quiserem, com a supervisão de quem estivesse acompanhando elas, neste caso teria uma folha explicando do que se trata aqueles materiais, sendo preciso:\nKits de papelaria, materiais artísticos, e acervo literário sobre diversidade. Educador(a) mediador(a) de leitura e equipe de apoio logístico. Áreas acolhedoras para rodas de conversa, mesas de criação e espaço para exposição dos trabalhos."
       },
       "capa": "https://drive.google.com/thumbnail?id=10KlDTcLL3grsC3hWiCg_i_dl3jwH-UY-&sz=w1600",
       "fotos": [
         {
           "src": "https://drive.google.com/thumbnail?id=123-EHNR1DF1NahXvxNrVs4FEeM3I6r_2&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 1 de 8).",
+          "alt": "Uma mesa branca, com diversos livros apoiados, ao fundo é possível notar uma tesoura preta, dois pedaços de papel crepom azul claro e um quase branco, as peças dos personagens espalhadas e a frente uma mão escolhendo um lápis de uma caneca cheia de lápis e canetinhas coloridas.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=1rtJmvOEDzVjE_-DfdXJCMzcK1nFg1-_R&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 2 de 8).",
+          "alt": "O foco da imagem mostra a base de organização da atividade, apoiados em uma mesa branca, onde tem uma \"placa\" com o descritivo da proposta da atividade, acima folhas de sulfite brancas, logo em seguida as peças dos personagens e uma nova \"placa\" igual a primeira, ao lado direito esta um tesoura preta e os dois pedaços de papel crepom, no lado esquerdo dessa segunda \"placa\" aparece uma mão e a ponta de dois livros, ainda do lado esquerdo da mesa, a frente da folha de sulfite, tem um tubo de cola liquida e um braço colorindo um pedaço de papel.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=1Oxke2BSLCUsYJm38lY2Nm_gShDQvcx0z&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 3 de 8).",
+          "alt": "No centro da imagem aparecem dois personagens criados na atividade, apoiados em uma mesa branca. A personagem do lado direito tem pele negra, um coque de cabelo castanho, usa uma jardineira de saia na cor laranja e um blusa amarela com listras também amarelas com tom mais escuro, e tênis brancos com meias também brancas. A personagem do lado esquerdo, também é de pele negra, tem um afro castanho claro e usa uma boina ao topo, usa uma camiseta verde com uma estrela roxa desenhada ao centro, uma saia de babados também roxa e tênis brancos com meias rosas. Ao lado direito das duas personagens é possível ver a ponta de folhas de sulfite e da \"placa\" de orientação da atividade.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=1oJS2H6VtfZXyW5lzzvMjGJtoaoU-US9T&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 4 de 8).",
+          "alt": "No topo na foto aparece um recorte da \"placa\" da atividade, no lado esquerdo e na ponta direita da imagem é possível ver a borda da mesa branca e sobras de pessoas próximas a mesa. No centro esta mais um dos personagens criados, sentado em uma cadeira de rodas, com pele parda, cabelos de dreads ruivo, óculos escuros redondos, usando uma camisa vermelha, um shorts amarelo, tênis laranjas e azuis, com meias também azuis, segurando uma câmera cinza na mão direita para quem olha de frente, usando um colar de quebra cabeças, com o cordão azul e a peça de quebra cabeça pendurada amarela.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=1YZ1oMA3yUp41iIxVclwdriYTr4WqY88V&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 5 de 8).",
+          "alt": "A imagem mostra a linha de beira da mesa branca do lado esquerdo, ao fundo esta um banco também branco, onde aparece uma sobra na ponta de cima do banco. No centro esta mais um dos personagens criado, com pele branca, cabelos castanhos com mechas loiras, usando uma boina vermelho escuro com amarelo, um vestido vermelho mais claro com desenhos em vermelho escuro e detalhes amarelo, segurando na mão direita, a quem vê, um presente vermelho com laço amarelo e botas em vermelho claro e vermelho escuro.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=17XuXKmsjc66hPhywobOCdc6q8mZKsUUd&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 6 de 8).",
+          "alt": "É possível ver um banco com pessoas sentadas ao fundo, com foco em uma mão segurando um personagem criado ao centro. O personagem tem pele branca, cabelos curtos, na altura da orelha, loiros, usa uma camisa preta com um gato vermelho desenhado no meio e mangas compridas com listras brancas e pretas, uma calça preta e tênis também pretos.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=1Ud6cJVbkoGMNeB2l_aNiUTiYp_Wc0WGT&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 7 de 8).",
+          "alt": "A imagem mostra a mesa branca com diversas coisa na parte de baixo, onde esta uma blusa de lã sobre um folha de papel, no lado direito uma mochila preta e um pote de sorvete, no lado direito um papel desenhado de tabuleiro, com outro pote de sorvete, este com tampa azul, no centro tem um conjunto de canetinhas e acima é possível ver três pessoas colorindo seus personagens.",
           "legenda": ""
         },
         {
           "src": "https://drive.google.com/thumbnail?id=1aYJnpwb1AB27L-h4VZ60BrUqcRXFtI2D&sz=w1600",
-          "alt": "As imagens mostram a interação do público com a atividade. Onde as pessoas utilizam de lápis e canetinhas coloridas para customizar e criar seus personagens, a partir das peças disponibilizadas, também são mostrados alguns desses personagens criados (foto 8 de 8).",
+          "alt": "N foto esta a vista geral da área da atividade, apoiada em uma mesa branca com uma pessoa sentada do lado direito, com as mãos apoiadas na mesa, no centro esta a atividade, sendo a disposição de baixo para cima da vista da imagem: dois personagens criados do lado esquerdo de uma \"placa\" da atividade, que esta ao meio e o lado direito vazio; a mão direita da pessoa sentada, com dois personagens criado a frente, do lado esquerdo de uma folha de sulfite com algumas peças dos personagens espalhado acima da folha e o lado direito vazio; Diversas peças dos personagens espalhadas, com a mão esquerda da pessoa sentada no lado esquerdo e uma caneta e uma tesoura no lado direito das peças; A \"placa\" da atividade no meio, no lado esquerdo uma cola liquida e uma caneca com canetinhas e lápis coloridos, no lado direito dois pedaços de crepom e uma fita crepe; Por fim, na parte de cima da imagem, diversos livros espalhados, cobrindo toda a mesa.",
           "legenda": ""
         }
       ],
