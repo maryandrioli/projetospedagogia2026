@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T03:45:46+00:00",
+  "atualizado_em": "2026-12-17T22:06:00+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -270,7 +270,7 @@
         "Isadora de Oliveira Tofaneli",
         "Leonardo Fiuza Palazzi",
         "Lucas Mendes",
-        "Marcella Passos de Almeida",
+        "Marcela Passos de Almeida",
         "Maria Clara Perroni",
         "Rafael Ferreira Andrade",
         "Rebeca Alves",
@@ -359,6 +359,93 @@
         "https://drive.google.com/drive/folders/1upuHyOevcxBgR9x4_wtJPSGpdh7DvBZA?usp=drive_link"
       ],
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-cabana-dos-contos",
+      "turma": "PED4",
+      "nome": "Cabana dos Contos",
+      "integrantes": [
+        "Ana Beatriz Oliveira de Souza",
+        "Gabriela Godinho",
+        "Irislene Santos",
+        "Kali Cruz",
+        "Mariana Beatriz"
+      ],
+      "resumo": "A Cabana dos Contos é um espaço lúdico e acolhedor, pensado para crianças da Educação Infantil de 4 até os 7 e 8 anos. Por meio de livros, conforto e elementos interativos, a proposta busca despertar o interesse pela leitura, estimular a imaginação e a criatividade, permitindo que as crianças mergulhem nas histórias, explorem seu universo e expressem suas próprias interpretações.",
+      "tipos": [
+        "Brincadeira ou vivência",
+        "Espaço brincante ou de leitura"
+      ],
+      "pergunta": "O projeto surgiu a partir da intenção de tornar o contato com a leitura uma experiência mais prazerosa, acolhedora e significativa para as crianças. Partimos da seguinte reflexão: como despertar o interesse pela leitura e incentivar a imaginação infantil por meio de um ambiente lúdico e convidativo? Assim, criamos a Cabana dos Contos, um espaço em que as crianças podem explorar os livros, mergulhar nas histórias, imaginar, brincar e expressar sua criatividade, desenvolvendo uma relação afetiva com a leitura.",
+      "publico": [
+        "Crianças de 2 a 5 anos",
+        "Crianças de 5 a 9 anos",
+        "Educadores",
+        "Famílias e comunidade"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Casa e família"
+      ],
+      "como_funciona": "A atividade acontece em um espaço organizado com uma cabana, tapete, almofadas, luzes de pisca-pisca, livros infantis variados e dobraduras temáticas. Também são disponibilizados folhas sulfite e lápis de cor para desenhos inspirados nas histórias.\n\nAs crianças podem participar individualmente ou em pequenos grupos, explorando o espaço livremente, escolhendo os livros que desejam ler, observando as ilustrações, criando suas próprias histórias e realizando desenhos.\n\nO adulto fica responsável por organizar e garantir a segurança do ambiente, estando disponível quando necessário, mas sem direcionar a atividade, permitindo que as crianças sejam protagonistas da experiência, respeitando suas escolhas, seu tempo e sua criatividade.",
+      "acolhimento": "A Cabana dos Contos acolhe diferentes crianças por ser um espaço inclusivo, flexível e aberto à exploração. Cada uma pode escolher os livros, observar as ilustrações, imaginar histórias, ouvir leituras, desenhar ou simplesmente aproveitar o ambiente. Crianças que ainda não leem podem explorar os livros pelas imagens e pela imaginação. A proposta respeita diferentes idades, ritmos de aprendizagem, culturas e necessidades, permitindo adaptações para crianças com deficiência. Assim, todas podem participar livremente, cada uma à sua maneira, sem cobranças ou limitações.",
+      "percurso": "Ao longo do semestre, nosso grupo passou por etapas de planejamento, organização e adaptação para desenvolver a Cabana dos Contos. Inicialmente, pensamos em utilizar uma cabana maior, mas, diante de alguns imprevistos, precisamos repensar a estrutura e adaptar a proposta com os materiais disponíveis. Essa mudança nos ensinou a importância da criatividade, da flexibilidade e do trabalho em equipe. Durante o processo, também compreendemos que um ambiente de aprendizagem não precisa de muitos recursos, mas de intencionalidade, acolhimento e oportunidades para que a criança explore livremente. O teste realizado com uma criança reforçou a importância da proposta e nos mostrou como a leitura pode se tornar uma experiência de imaginação, brincadeira e descoberta.",
+      "referencias": "Livro “Caderno do educador mão na massa: dos princípios às práticas” \nE vivências durante o estágio.",
+      "especificos": {
+        "achado": "O teste realizado com uma criança revelou que o ambiente influencia a forma como ela se aproxima dos livros. Observamos que um espaço acolhedor, confortável e visualmente atrativo desperta a curiosidade e o interesse pela leitura. A criança demonstrou entusiasmo ao explorar a cabana, utilizando-a também como espaço de imaginação, brincadeira e descanso. Essa experiência reforçou nossa percepção de que o contato com os livros pode se tornar mais significativo quando acontece de maneira livre, prazerosa e respeitando a curiosidade infantil.",
+        "versoes": "Na primeira versão do protótipo, planejamos montar um espaço de leitura utilizando uma cabana de maior porte, com o objetivo de criar um ambiente acolhedor e atrativo para as crianças. Durante a organização, precisamos adaptar a proposta, utilizando uma cabana menor emprestada pela professora. Com essa mudança, reorganizamos o espaço, acrescentando tapete, almofadas, luzes, livros e dobraduras. No teste realizado com uma criança, recebemos um retorno positivo, percebendo seu entusiasmo e interesse pelo ambiente. A experiência reforçou a importância de manter um espaço confortável, lúdico e que permita a exploração livre, sem direcionar as escolhas da criança.",
+        "dimensoes": "Disposição e prazer: A cabana proporciona um ambiente aconchegante e divertido, despertando a curiosidade e o interesse das crianças pela leitura, tornando esse momento prazeroso.\n\nContexto digital: A proposta valoriza o contato direto com os livros físicos, oferecendo uma experiência de exploração, imaginação e interação longe das telas.\n\nDiferentes ritmos: Cada criança tem liberdade para escolher os livros, explorar as histórias, observar as imagens e participar no seu próprio tempo, respeitando suas particularidades e formas de aprendizagem.\n\nSegurança para tentar: O ambiente acolhedor permite que as crianças se expressem livremente, criem suas próprias interpretações, imaginem histórias e façam desenhos sem medo de errar ou de serem julgadas.",
+        "espacos": "Quando a Cabana dos Contos sai da sala de aula e chega a uma biblioteca ou espaço cultural, a proposta amplia suas possibilidades de interação e aprendizagem. Na biblioteca, pode despertar o interesse das crianças  e incentivar o hábito da leitura. Já em espaços culturais, pode proporcionar novas experiências de imaginação, convivência e descoberta. Em qualquer ambiente, a proposta mantém sua essência, oferecer um espaço acolhedor, acessível e lúdico, no qual as crianças tenham liberdade para explorar os livros e construir suas próprias experiências com a leitura.",
+        "integracao": "A Cabana dos Contos pode integrar a   bibliotecas escolares, bibliotecas públicas e espaços culturais, como  a Biblioteca da Brasital, por meio de atividades de incentivo à leitura, oficinas e momentos de exploração literária. O espaço pode ser disponibilizado em dias e horários específicos, permitindo que as crianças escolham livros, explorem histórias e expressem sua imaginação livremente.\n\nPara sua realização, seriam necessários uma cabana, tapete, almofadas, iluminação aconchegante, livros infantis variados, folhas e lápis de cor. Também seria importante contar com um espaço adequado, seguro e acessível, além de profissionais ou responsáveis para organizar o ambiente e acompanhar as crianças quando necessário."
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1JYDB8sI247mdItKjYT7pmdBpbT_YFjK_&sz=w1600",
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1oU6dkI6nqNqMCq_kGi3vN5tkFjRl0r8h&sz=w1600",
+          "alt": "Apresentação do nosso projeto para o Diretor Frank",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1Yewsg5Nnejw_xJO871LEhxtg1u7PFE-Y&sz=w1600",
+          "alt": "Apresentação do nosso projeto para o Professor José",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1llHLkrUylI5fYE9TK9TVv83FvDM--MsN&sz=w1600",
+          "alt": "Experiência da Profesosra Mary com a professora Raquel",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1B1r7_Q1qF-GKgCJhI9SZNWFxPfgRjSZ5&sz=w1600",
+          "alt": "Experiência do professor Zarpelão com a nossa cabana e o livro que lemos para ele",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1hNemzjYS8uegpYj--v8heChy5hDzmKAN&sz=w1600",
+          "alt": "Nosso projeto e as integrantes",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1vTom9LGv7_7Bmrns8QVEZ9Xlkgsxaypc&sz=w1600",
+          "alt": "Nosso projeto final cabana do contos",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1OuYYzT8HSz-ud2LehHAdsteL6hWZt-F5&sz=w1600",
+          "alt": "",
+          "legenda": ""
+        }
+      ],
+      "video": {
+        "url": "https://drive.google.com/file/d/1bse52m72TFQw4t0lqeZ_YDxEngKPyA4i/view"
+      },
+      "audios": [],
+      "anexos": [],
+      "links": [],
+      "licenca": ""
     },
     {
       "id": "ped4-calivroscopio",
