@@ -3,6 +3,7 @@
 (function () {
   'use strict';
   var CFG = window.GALERIA_CONFIG;
+  var ORIENTACAO = 'Orientadora: Profa. Mary Grace P. Andrioli';
   var TURMA = document.body.dataset.turma;
   var INFO = CFG.turmas[TURMA];
   var grade = document.getElementById('grade');
@@ -56,6 +57,7 @@
     if (p.resumo) corpo.appendChild(el('p', { classe: 'resumo', texto: p.resumo }));
     else corpo.appendChild(textoProvisorio());
     corpo.appendChild(el('p', { classe: 'autoria', texto: p.integrantes && p.integrantes.length ? p.integrantes.join(', ') : 'Integrantes do grupo' }));
+    corpo.appendChild(el('p', { classe: 'orientacao', texto: ORIENTACAO }));
     b.appendChild(corpo);
     b.addEventListener('click', function () { abrir(p, b); });
     return b;
@@ -114,6 +116,7 @@
     c.appendChild(el('span', { classe: 'selo', texto: TURMA + ' · ' + INFO.disciplina, style: 'background:var(--turquesa);color:#fff;display:inline-block;padding:3px 12px;border-radius:999px;font-size:.8rem;font-weight:700' }));
     c.appendChild(el('h2', { id: 'detalhe-titulo', texto: p.nome }));
     c.appendChild(el('p', { classe: 'autoria', texto: p.integrantes && p.integrantes.length ? 'Grupo: ' + p.integrantes.join(', ') : 'Grupo: integrantes a confirmar' }));
+    c.appendChild(el('p', { classe: 'orientacao', texto: ORIENTACAO }));
     c.appendChild(p.resumo ? el('p', { classe: 'resumo-grande', texto: p.resumo }) : textoProvisorio());
 
     var ficha = el('dl', { classe: 'ficha' });
