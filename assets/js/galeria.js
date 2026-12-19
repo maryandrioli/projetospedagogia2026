@@ -167,15 +167,29 @@
     acoes.appendChild(el('p', { classe: 'nota', texto: p.licenca ? 'Licença: ' + p.licenca : 'Licença a ser indicada pelo grupo.' }));
     c.appendChild(acoes);
 
+    if (!p.provisorio && window.citarProjeto) {
+      var ref = window.citarProjeto(p);
+      var cita = el('div', { classe: 'citacao' }, [el('h3', { texto: 'Como citar este projeto' })]);
+      var refP = el('p', { classe: 'citacao-texto' });
+      refP.innerHTML = ref.html;
+      cita.appendChild(refP);
+      cita.appendChild(window.botaoCopiar(ref.texto));
+      c.appendChild(cita);
+    }
+
     conteudo.appendChild(c);
     dialogo._origem = origem;
     if (typeof dialogo.showModal === 'function') dialogo.showModal(); else dialogo.setAttribute('open', '');
     dialogo.scrollTop = 0;
+    if (p.id && history.replaceState) history.replaceState(null, '', '#' + p.id);
   }
 
   dialogo.querySelector('.fechar').addEventListener('click', function () { dialogo.close(); });
   dialogo.addEventListener('click', function (e) { if (e.target === dialogo) dialogo.close(); });
-  dialogo.addEventListener('close', function () { if (dialogo._origem) dialogo._origem.focus(); });
+  dialogo.addEventListener('close', function () {
+    if (history.replaceState && location.hash) history.replaceState(null, '', location.pathname + location.search);
+    if (dialogo._origem) dialogo._origem.focus();
+  });
 
   // ---------- dados ----------
   function provisorios() {
@@ -192,5 +206,12 @@
       if (d.atualizado_em) document.getElementById('atualizado').textContent = 'Última atualização: ' + new Date(d.atualizado_em).toLocaleString('pt-BR', { dateStyle: 'long', timeStyle: 'short' }) + '.';
     })
     .catch(function () { projetos = provisorios(); })
-    .then(function () { montarFiltros(); desenhar(); });
+    .then(function () {
+      montarFiltros();
+      desenhar();
+      // Endereço com #id do projeto (usado nas referências) abre o projeto diretamente.
+      var alvo = decodeURIComponent(location.hash.slice(1));
+      var achado = alvo && projetos.filter(function (p) { return p.id === alvo; })[0];
+      if (achado) abrir(achado, null);
+    });
 })();
