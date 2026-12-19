@@ -166,3 +166,12 @@ dialog.detalhe::backdrop { background: rgba(38, 33, 45, .65); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Como citar (ABNT) */
+.citacao { margin-top: 22px; }
+.rodape .citacao h2 { font-size: 1rem; margin: 0 0 6px; color: #fff; }
+.citacao-texto { font-size: .9rem; line-height: 1.5; overflow-wrap: anywhere; }
+.detalhe .citacao { border-left: 4px solid var(--turquesa); background: rgba(31,168,154,.08); padding: 12px 16px; border-radius: 6px; }
+.detalhe .citacao h3 { margin-top: 0; }
+.botao-copiar { font: inherit; font-size: .82rem; font-weight: 700; cursor: pointer; border: 1.5px solid currentColor; background: transparent; color: inherit; border-radius: 999px; padding: 4px 14px; }
+.rodape .botao-copiar { color: var(--limao); }
