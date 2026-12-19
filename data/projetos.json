@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T19:30:00+00:00",
+  "atualizado_em": "2026-12-19T20:50:10+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -276,7 +276,7 @@
         "Rebeca Alves",
         "Rebeca Teles"
       ],
-      "resumo": "Nosso projeto “Propostas de espaços brincantes na Brasital - São Roque/SP” tem como objetivo a estruturação de um espaço público em que jogos, brinquedos e brincadeiras possam ser trabalhados com crianças de diferentes faixas etárias. \nNesta brinquedoteca, a diversidade cultural de nosso país será apresentada de forma lúdica e interativa, valorizando a criatividade e o brincar!",
+      "resumo": "Nosso projeto Propostas de espaços brincantes na Brasital - São Roque/SP tem como objetivo a estruturação de um espaço público em que jogos, brinquedos e brincadeiras possam ser trabalhados com crianças de diferentes faixas etárias. \nNesta brinquedoteca a diversidade cultural de nosso país será apresentada de forma lúdica e interativa, valorizando a criatividade e o brincar!",
       "tipos": [
         "Espaço brincante ou de leitura",
         "Projeto de educação e cultura"
@@ -287,17 +287,21 @@
         "Crianças de 9 a 12 anos"
       ],
       "onde": [
-        "Brinquedoteca"
+        "Escola",
+        "Biblioteca escolar ou pública",
+        "Espaço cultural ou museu",
+        "Brinquedoteca",
+        "Praça ou espaço público"
       ],
-      "como_funciona": "Foi produzida uma maquete de como seria uma brinquedoteca ideal, tendo como base o espaço brincante desativado da Brasital, em São Roque/SP. Buscamos valorizar a cultura afro-brasileira e indígena, em consonância com a Lei nº 11.645/2008. Além da proposta do espaço físico, trouxemos vivências de jogos, brinquedos e brincadeiras que podem ser realizadas neste espaço brincante.",
-      "acolhimento": "O espaço brincante e suas atividades poderão ser adaptados às necessidades e possibilidades de cada participante, respeitando seus ritmos, diferenças e condições de mobilidade.",
+      "como_funciona": "​Para mostrar como seria uma brinquedoteca voltada ao brincar livre e coletivo, construímos uma maquete inspirada no espaço brincante desativado da Brasital, em São Roque/SP. A proposta parte da valorização das culturas afro-brasileira e indígena, de acordo com a Lei nº 11.645/2008.\n\n​Além de imaginar o espaço físico, reunimos vivências de jogos, brinquedos e brincadeiras que podem acontecer por lá.",
+      "acolhimento": "​Na nossa proposta, o brincar se adapta a quem participa, e não o contrário. Tanto o espaço físico quanto as atividades foram pensados para receber crianças de diferentes idades, culturas e condições de mobilidade, respeitando o ritmo e o jeito de cada uma.\n\n​Ao explorar o projeto, você vai ver que essa flexibilidade permite que cada criança participe do seu modo, seja na forma de se movimentar, de interagir ou de brincar.",
       "percurso": "A proposta inicial era produzir um edital cultural de uma brinquedoteca para a cidade de São Roque, buscando contribuições diretas do Quilombo do Carmo e da comunidade indígena de Carapicuíba/SP. Durante o desenvolvimento do projeto, decidimos materializar a proposta em formato de maquete, com experimentação de jogos e brincadeiras que podem ser realizadas na Brinquedoteca.",
       "referencias": "Alves, P. P., Oliveira, L. M. S. R. de, Silva, T. B. da, Fonseca, R. B., & Costa, E. da S. (2026). INFÂNCIAS QUILOMBOLAS E TERRITÓRIO: O BRINCAR COMO EXPRESSÃO DE CULTURA, NATUREZA E PERTENCIMENTO. Revista Ibero-Americana de Humanidades, Ciências e Educação, 12(9), 1-23.\nANGELO, Maria de Fatima da Silva et al. Pedagogia indígena em jogos e brincadeiras na busca de um ensino diferenciado nas escolas indígenas. Revista Eletrônica Casa de Makunaima, v. 6, n. 1, p. 1-17, 2024.\nBROUGÈRE, G. Brinquedo e cultura.\nCardápio de Jogos e Brincadeiras Quilombolas - Plan International\nFREIRE, P. Pedagogia da autonomia. \nKISHIMOTO, T. M. Jogo, brinquedo, brincadeira e a educação.\nLena Martins - Boneca Abayomi - https://www.youtube.com/live/zuRzkqzeKas?is=Cb-TGQOrubag2rt4\nPÉREZ, Beatriz Corsino; SOUZA, Estefani Peixinho de. “Como é bom brincar, cafuringar”: transmissão intergeracional e apropriação do território pelas crianças quilombolas. DESIDADES, Rio de Janeiro, n. 32, p. 156-172, jan./abr. 2022. \nPEREIRA, Arliene Stephanie Menezes. Práticas corporais indígenas: jogos, brincadeiras e lutas para a implementação da Lei nº 11.645/08 na Educação Física escolar. Fortaleza: Aliás Editora, 2021. (Coleção Mulheres na Ciência, v. 2).\nPIAGET, Jean. A formação do símbolo na criança: imitação, jogo e sonho, imagem e representação. 3. ed. Rio de Janeiro: LTC, 1990.\nSANTOS, Maria Walburga dos. Educação quilombola: nas trilhas com as crianças e o lúdico. Revista da Associação Brasileira de Pesquisadores/as Negros/as (ABPN), v. 8, n. 18, p. 185-214, 2016",
       "especificos": {
         "modalidade": "c) Espaço brincante",
-        "cultura": "O projeto foi baseado em um espaço existente na Brasital, em São Roque - SP, sem seguir estritamente suas medidas e especificidades. Buscamos ressignificar o espaço através da valorização e do resgate de brincadeiras, jogos e brinquedos ancestrais, praticados e vivenciados por diferentes comunidades quilombolas no Brasil. São práticas transmitidas de geração em geração, que vêm sofrendo com um apagamento e substituição sistêmica por novos costumes.",
-        "campo": "Como não foi possível visitar presencialmente comunidades quilombolas e indígenas, fomos até a Brasital, em São Roque, com o objetivo de observar a brinquedoteca local. Contudo, recebemos informações não oficiais de que o espaço está desativado há aproximadamente seis anos. Com essa limitação de campo, buscamos referências visuais na internet e adaptamos a proposta do projeto de acordo com os registros e as informações disponíveis.",
-        "conceitos": "Na perspectiva do projeto, define-se o jogo como uma atividade estruturada por regras e objetivos, voltada ao estímulo do raciocínio lógico, da estratégia e da interação entre os diferentes sujeitos. O brinquedo se refere ao suporte material utilizado na exposição. A brincadeira manifesta-se na vivência lúdica em si, marcada pelas trocas, descobertas e pela participação ativa dos envolvidos. Entendemos o espaço brincante enquanto ambiente em que jogo, brinquedo e brincadeira são articulados e fomentam a interação social, promovendo desafios físicos e cognitivos."
+        "cultura": "A nossa proposta parte de um espaço que já existe na Brasital, em São Roque/SP, mas sem a obrigação de seguir exatamente as suas medidas e especificidades originais. A ideia que trazemos aqui é ressignificar esse lugar por meio da valorização e do resgate de brincadeiras, jogos e brinquedos ancestrais praticados e vivenciados por diferentes comunidades quilombolas no Brasil.\n\n​São práticas transmitidas de geração em geração e que, ao longo do tempo, vêm sofrendo um apagamento e uma substituição sistêmica por novos costumes.",
+        "campo": "Como não conseguimos visitar presencialmente comunidades quilombolas e indígenas, fomos até a Brasital, em São Roque, para observar a brinquedoteca local. Lá, recebemos informações não oficiais de que o espaço está desativado há cerca de seis anos.\n​Diante dessa limitação de campo, buscamos referências visuais na internet e adaptamos a proposta do projeto com base nos registros e nas informações disponíveis.",
+        "conceitos": "Para você entender como o nosso projeto é organizado, vale conhecer a diferença entre os quatro conceitos que usamos aqui:\n\n​Jogo: uma atividade estruturada por regras e objetivos, voltada ao estímulo do raciocínio lógico, da estratégia e da interação entre os diferentes participantes.\nBrinquedo: suporte material utilizado na exposição. \n​Brincadeira: a vivência lúdica em si, marcada pelas trocas, pelas descobertas e pela participação ativa de quem está envolvido. ​\nEspaço brincante: o ambiente onde o jogo, brinquedo e brincadeira se articulam, fomentam a interação social e promovem desafios físicos e cognitivos."
       },
       "capa": "https://drive.google.com/thumbnail?id=1zH9PtHNwoPQqGAN9sD_BVXO04ih_ioeP&sz=w1600",
       "fotos": [
@@ -699,6 +703,49 @@
         "https://drive.google.com/file/d/1J90lydQxDHB4DQQH4p_UjhjnLWWN-8CX/view"
       ],
       "links": [],
+      "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
+    },
+    {
+      "id": "ped4-ecobags-literarias",
+      "turma": "PED4",
+      "nome": "Ecobags Literárias",
+      "integrantes": [
+        "Maria Eduarda Alves",
+        "Letícia Caroline",
+        "Yasmin Nesiyama",
+        "Camille Rodrigues"
+      ],
+      "resumo": "eEcobag para incentivar as crianças a lerem mais, através da curiosidade. Na ecobag acompanha um livro, um caderninho para as crianças desenharem o que mais gostaram do livro) canetinha colorida e um manual de regras. Para a faixa etária de 7 à 9 anos que irão levar a ecobag para casa até que todos tenham feito a leitura. Para encerrar, cada turma fará um desenho na ecobag com as canetinhas.",
+      "tipos": [
+        "Material ou kit de apoio"
+      ],
+      "pergunta": "Incentivo de leitura para as criança",
+      "publico": [
+        "Crianças de 5 a 9 anos"
+      ],
+      "onde": [
+        "Escola",
+        "Biblioteca escolar ou pública"
+      ],
+      "como_funciona": "Ecobag, Iīvro, cantinhas, manual. Dinâmica feita com toda a sala, cada semana a ecobag fica com um aluno",
+      "acolhimento": "livros com imagens, crianças levam para casa então podem ter auxílio dos pais",
+      "percurso": "decidimos a partir de uma consenso em uma atividade onde vivenciamos experiência parecidas com a proposta",
+      "referencias": "Vivências de integrantes do grupo",
+      "especificos": {
+        "achado": "Professor achou muito interessante ter o caderninho de desenhos pois as crianças registram o que mais foi interessante para elas",
+        "versoes": "versão única",
+        "dimensoes": "a criança iria se interessar pela leitura do livro ao ver o registro dos outros colegas, por querer fazer um desenho diferente ou até melhor; o tempo que a ecobag ficaria com cada aluno depende do nível/ritmo de leitura da sala, então é algo d~finido pela professora",
+        "espacos": "Em um ambiente fora da sala, teria que ser organizado um grupo de alunos/crianças para fazer o rodízio da ecobag",
+        "integracao": "única mudança seria organizar um grupo fixo ou não para o rodízio de ecobag"
+      },
+      "capa": "https://drive.google.com/thumbnail?id=1ulv_EHZId2y2ESREMyqu-0CrcMimSBYh&sz=w1600",
+      "fotos": [],
+      "video": null,
+      "audios": [],
+      "anexos": [],
+      "links": [
+        "https://drive.google.com/file/d/1n4wd1L6ww3YkULGBPMMXBrjWDKQ4KG8H/view?usp=drivesdk"
+      ],
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
     },
     {
