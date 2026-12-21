@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T13:01:15+00:00",
+  "atualizado_em": "2026-12-21T01:27:56+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -718,7 +718,7 @@
         "Yasmin Ruivo Nesiyama",
         "Camille Rodrigues de Souza Santos"
       ],
-      "resumo": "Ecobag para incentivar as crianças a lerem mais, através da curiosidade. Na ecobag acompanha um livro, um caderninho para as crianças desenharem o que mais gostaram do livro) canetinha colorida e um manual de regras. Para a faixa etária de 7 à 9 anos que irão levar a ecobag para casa até que todos tenham feito a leitura. Para encerrar, cada turma fará um desenho na ecobag com as canetinhas.",
+      "resumo": "O projeto reúne três ecobags itinerantes para incentivar a leitura na infância a partir da curiosidade. Cada sacola contém um livro infantil, um caderno sem pautas para a criança desenhar o que mais gostou na história, um kit de canetinhas coloridas e um manual com orientações de uso. Em um rodízio organizado pelo professor, as crianças de 5 a 9 anos levam a ecobag para casa, fazem a leitura e registram suas impressões em desenhos, até que toda a turma tenha participado. Ao final, a turma personaliza as ecobags com desenhos feitos com as canetinhas.",
       "tipos": [
         "Material ou kit de apoio"
       ],
@@ -742,13 +742,34 @@
         "integracao": "A proposta pode ser integrada à programação de bibliotecas escolares e públicas por meio de parcerias com professores, bibliotecários e responsáveis pelos espaços. As ecobags podem circular entre os participantes, funcionando como uma atividade de incentivo à leitura e de aproximação com o acervo da biblioteca. Em espaços como a Biblioteca da Brasital, seria possível organizar encontros de leitura, momentos de compartilhamento dos desenhos e atividades de personalização das ecobags. Para isso, seriam necessários os kits com os materiais, a disponibilidade de livros adequados à faixa etária, um espaço para realização das atividades e a participação de um adulto mediador para orientar a dinâmica e organizar o rodízio."
       },
       "capa": "https://drive.google.com/thumbnail?id=14gtY5oaYd8nbVBx6cyjb4BB6n-0ar-9O&sz=w1600",
-      "fotos": [],
-      "video": null,
+      "fotos": [
+        {
+          "src": "https://drive.google.com/thumbnail?id=1NZfykCmnAtpPRrxgy6Nqm2jNsBLPJ6rA&sz=w1600",
+          "alt": "Três sacolas de algodão cru dispostas lado a lado sobre uma mesa clara. Sobre cada sacola estão um livro infantil, um caderno artesanal com a inscrição \"Ilustre aqui\" e um estojo com doze canetas coloridas de ponta dupla. Ao lado de cada conjunto, um cartão com o texto \"Ecobag literária: o que tem dentro da sacola?\".",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=16E3Mq95bDD3tMKuaaQYBk_tHC1vjlpK8&sz=w1600",
+          "alt": "Jovem de camiseta verde, debruçado sobre uma mesa branca, desenha com caneta verde em uma folha apoiada sobre uma sacola de algodão. Ao redor estão um estojo de canetas coloridas, um caderno aberto com um desenho em rosa e um dos livros da proposta.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1o2LfKNAX-wvNGydDQ42scMMHG3twfmz5&sz=w1600",
+          "alt": "Vista superior de uma mesa. Uma estudante desenha um rosto com caneta rosa em uma folha branca. À frente, um livro infantil aberto; ao lado, a sacola de algodão, o caderno \"Ilustre aqui\" e o estojo de canetas.",
+          "legenda": ""
+        },
+        {
+          "src": "https://drive.google.com/thumbnail?id=1-UZxKtEso4GnY5Of5XaE1xO8TFF8-dgY&sz=w1600",
+          "alt": "Duas jovens em pé diante de uma mesa com os materiais do projeto, observando a ecobag e o livro expostos. Ao fundo, estante expositora com histórias em quadrinhos e livros juvenis, e uma rampa de acesso.",
+          "legenda": ""
+        }
+      ],
+      "video": {
+        "url": "https://drive.google.com/file/d/1n4wd1L6ww3YkULGBPMMXBrjWDKQ4KG8H/view?usp=drivesdk"
+      },
       "audios": [],
       "anexos": [],
-      "links": [
-        "https://drive.google.com/file/d/1n4wd1L6ww3YkULGBPMMXBrjWDKQ4KG8H/view?usp=drivesdk"
-      ],
+      "links": [],
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
     },
     {
