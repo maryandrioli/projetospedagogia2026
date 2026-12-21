@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T13:44:56+00:00",
+  "atualizado_em": "2026-12-21T23:20:51+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -163,7 +163,7 @@
           "legenda": "Visitante conhecendo e experimentando o jogo Mancala (Awele)."
         }
       ],
-      "video": null,
+      "video": {"url": "https://drive.google.com/file/d/1SEgMw4CW27_-NX_2UoQPgXV7Os6nfx8h/view"},
       "audios": [],
       "anexos": [
         "https://drive.google.com/file/d/1F1E73Eo7NHg7gdKIokxdsA3cfLFAPZ5x/view",
