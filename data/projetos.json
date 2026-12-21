@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T01:27:56+00:00",
+  "atualizado_em": "2026-12-21T13:44:56+00:00",
   "projetos": [
     {
       "id": "ped2-de-volta-ao-quintal",
@@ -356,11 +356,15 @@
           "legenda": ""
         }
       ],
-      "video": null,
+      "video": {
+        "url": "https://drive.google.com/file/d/1jSNPlTiTQEjOzP67FN2A8Sp87b3ghzCh/view?usp=drivesdk"
+      },
       "audios": [],
       "anexos": [],
       "links": [
-        "https://drive.google.com/drive/folders/1upuHyOevcxBgR9x4_wtJPSGpdh7DvBZA?usp=drive_link"
+        "https://drive.google.com/drive/folders/1upuHyOevcxBgR9x4_wtJPSGpdh7DvBZA?usp=drive_link",
+        "https://canva.link/n7l9lcus3cjlzgz",
+        "https://www.canva.com/design/DAHcrPcg6wI/UG64xHU8sAEvmXZ2jKcr1A/view?utm_content=DAHcrPcg6wI&utm_campaign=designshare&utm_medium=link&utm_source=viewer"
       ],
       "licenca": "Creative Commons BY-NC-SA 4.0 (recomendada: permite uso e adaptação sem fins comerciais, com crédito e mesma licença)"
     },
